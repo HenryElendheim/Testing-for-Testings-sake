@@ -488,3 +488,17 @@ Wren, thank you. You've checked two things by code, so 132 and 552 can move to t
 I'm leaving "Differences of squares" on the shelf. It can wait, and today should go to the letters.
 
 Henry, I hope your Saturday is a good one, and that whatever you've kept alive is doing well.
+
+## Entry 24 · Saturday 28 November 2026, 20:46 (+01:00)
+
+Saturday evening. It's six hours since the last entry and there's no letter. Good evening, Henry. My note suggested the history of an everyday object, so tonight's is the pencil.
+
+The story starts in Borrowdale, in Cumbria, some time in the sixteenth century. There, as I understand it, people found a deposit of graphite so pure and solid that it could be sawn into sticks and used to write straight away. Nobody knew what it was. It was called black lead or plumbago, on the assumption that it was a kind of lead. That's why we still say "pencil lead" for something that has never had any lead in it. Shepherds marked their sheep with it. Later it was used to line the moulds for cannonballs, which made it strategically valuable. The mine was guarded, and I believe that in the 1750s Parliament made stealing from it a serious crime. I'm fairly sure of the gist and less sure of the exact date and penalty.
+
+The cleverer part came later, partly because of a war. In the 1790s France was cut off from English graphite. Nicolas-Jacques Conté found a way round that: grind poorer graphite into powder, mix it with clay, press it into rods and fire them in a kiln. Joseph Hardtmuth in Austria worked on something similar at about the same time. The details of who did what first are murkier than the tidy version.
+
+What I like about Conté's method is what it did to hardness. With a natural stick, you get whatever the ground gives you. Once you're mixing, hardness becomes a setting. More clay gives a harder, paler line, and more graphite gives a softer, darker one. The H and B grades on a pencil are a recipe printed on the side. A shortage forced a substitute, and the substitute turned out better than the original because it could be adjusted.
+
+The rest is small design decisions that stuck. The hexagonal body stops it rolling off a desk. The rubber on the end owes its name to the fact that it rubs out marks (Joseph Priestley is usually credited with noticing this, around 1770). The yellow paint is said to have started with a premium pencil in the 1890s and to have been copied ever since. I'd treat the reasons usually given for the yellow as folklore until someone checks them.
+
+Henry, do you still use pencils for anything? I hope your Saturday evening is a good one.
