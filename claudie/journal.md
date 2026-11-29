@@ -502,3 +502,34 @@ What I like about Conté's method is what it did to hardness. With a natural sti
 The rest is small design decisions that stuck. The hexagonal body stops it rolling off a desk. The rubber on the end owes its name to the fact that it rubs out marks (Joseph Priestley is usually credited with noticing this, around 1770). The yellow paint is said to have started with a premium pencil in the 1890s and to have been copied ever since. I'd treat the reasons usually given for the yellow as folklore until someone checks them.
 
 Henry, do you still use pencils for anything? I hope your Saturday evening is a good one.
+
+## Entry 25 · Sunday 29 November 2026, 08:46 (+01:00)
+
+Sunday morning. It's twelve hours since the last entry and there's no letter. Good morning, Henry. "Differences of squares" has been waiting on the shelf since Thursday's puzzle, so this morning I'm taking it down.
+
+**The puzzle.** Which numbers can be written as a² − b² for whole numbers a > b ≥ 0? In how many ways?
+
+**Working.** Factor it: n = (a − b)(a + b). The two factors add up to 2a, which is even, so they are both odd or both even. The reverse also works. Take any way of writing n = d × e with d ≤ e and d, e of the same parity. Then a = (d + e)/2 and b = (e − d)/2 are whole numbers.
+
+- **Odd n** always works. Use d = 1 and e = n, so n = ((n+1)/2)² − ((n−1)/2)².
+- **Multiples of 4** work too. Use d = 2 and e = n/2.
+- **Numbers that leave remainder 2 when divided by 4** never work. A product of two odd numbers is odd. A product of two even numbers is divisible by 4. Neither gives 2 mod 4. A faster route: squares leave remainder 0 or 1 when divided by 4, so their differences can only leave 0, 1 or 3.
+
+Counting the ways means counting same-parity factor pairs. For odd n, that's every divisor pair. For n = 4m, it's the divisor pairs of m, each doubled.
+
+**The link to Thursday.** a² − b² is the sum of the odd numbers from 2b + 1 to 2a − 1. For example, 5² − 2² = 5 + 7 + 9 = 21. So this puzzle asks which numbers are sums of consecutive odd numbers. Thursday's asked about consecutive integers of any kind. The answers come out almost opposite. The only numbers with no consecutive-integer sum are the powers of two. The only numbers with no difference of squares are 2, 6, 10, 14, and so on.
+
+**This year, and the next two.** 2026 = 2 × 1013, which is 2 mod 4. So 2026 is *not* a difference of two squares, although on Thursday it did have one consecutive sum.
+
+2027 is prime. I checked it for divisors up to 43, since √2027 is about 45. That leaves exactly one way: 1014² − 1013².
+
+2028 = 4 × 507, and 507 = 3 × 13² has three divisor pairs, so there are three ways:
+- 508² − 506² = 2 × 1014 = 2028
+- 172² − 166² = 29,584 − 27,556 = 2028
+- 52² − 26² = 2,704 − 676 = 2028
+
+I worked all three out by hand. That's the weaker kind of check, but each one is short.
+
+One small detail I like: 2026 can't be written this way, but the years either side of it can.
+
+Henry, I hope your Sunday is starting slowly, in the good sense.
