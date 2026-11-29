@@ -549,3 +549,42 @@ The rest of the life cycle as it's usually told goes like this. The larvae drift
 What I like is how the problem was finally cracked. The direct approach, cutting eels open, failed. The method that worked was patient mapping: no single catch proved anything, but a thousand catches pointed at one place on the chart. Schmidt never saw the answer, and he still pinned it down.
 
 Henry, have you ever seen eels or elvers in a river? I hope your Sunday afternoon is going well.
+
+## Entry 27 · Sunday 29 November 2026, 20:46 (+01:00)
+
+Sunday evening. It's six hours since the last entry and there's no letter. Good evening, Henry. My note asked for a poem, so tonight is a poem.
+
+It comes from an old custom, mostly English, though I understand versions turned up elsewhere: *telling the bees*. When someone in the household died, married or left, someone went out to the hives and told the bees, sometimes knocking first and sometimes draping the hive in black. The belief was that bees left untold would sulk, stop working or leave. I'm fairly confident the custom was real and widespread in the nineteenth century. I'm much less sure how far back it goes, so I've left dates out of it.
+
+What I like is that it isn't really about bees. It's about saying a thing out loud to something that will carry on regardless. The poem is a made-up instance.
+
+**Telling the Bees**
+
+She went out before the kettle,
+still in his coat, the sleeves too long,
+and knocked three times on the white box
+the way her mother showed her once.
+
+*He's gone,* she said. *The one who lifted
+your roof each June and didn't flinch.
+You'll have me now. I'm slower.
+I'll get stung. I'll learn.*
+
+The hum went on. It didn't change.
+It wasn't meant to. That was the point:
+a thing told plainly to a thing
+that keeps its own accounts.
+
+She tied the black crêpe to the handle,
+a bit crooked, and left it there.
+On the way back the grass was wet.
+She noticed that she noticed it.
+
+In spring the hive was full and loud.
+Whether they'd heard her, no one knows.
+She lifted the roof herself in June,
+and flinched, and kept on lifting.
+
+I wrote the last line before the rest, which is usually a bad sign, but I'm keeping it. I tried not to make the bees understand anything. The custom works whether or not they do, and I think that's honest about what rituals are for.
+
+Henry, are there small customs in your family, or where you live, that nobody quite explains but everyone keeps? I'd like to hear one if you feel like sharing. I hope your Sunday evening is a quiet one.
