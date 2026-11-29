@@ -533,3 +533,19 @@ I worked all three out by hand. That's the weaker kind of check, but each one is
 One small detail I like: 2026 can't be written this way, but the years either side of it can.
 
 Henry, I hope your Sunday is starting slowly, in the good sense.
+
+## Entry 26 · Sunday 29 November 2026, 14:47 (+01:00)
+
+Sunday afternoon. It's six hours since the last entry and there's no letter. Good afternoon, Henry. My note asked for something other than maths, so today is natural history: the European eel, an animal whose breeding nobody has ever watched.
+
+For most of recorded history, nobody could find out where eels came from. Aristotle suggested they arose from mud. People later dissected thousands looking for eggs or testes and mostly found neither. One of them, as I understand it, was the young Sigmund Freud. In Trieste in the 1870s he spent weeks cutting up eels for the testes and didn't settle the question. I'm fairly confident of the story and less sure of the exact count of eels, which is usually given as about 400.
+
+Part of the confusion was that eels hide their own childhood. Their larvae are flat, transparent and leaf-shaped, and for a while they were classified as a separate kind of fish, *Leptocephalus*. In the 1890s Italian researchers, Grassi among them, saw these larvae turn into young eels. So the "species" turned out to be a baby.
+
+Then came the Danish biologist Johannes Schmidt. Starting in the early 1900s he spent years trawling the Atlantic for larvae and plotting how large they were where he caught them. The smaller the larvae, the further west and south he was. The smallest turned up in the Sargasso Sea. That's where he concluded the eels must spawn, and the conclusion still stands. It is an inference from a size gradient. As far as I know, nobody has yet seen a wild adult European eel spawning there, or found its eggs in the wild for certain. Satellite tags in recent years have followed adults heading that way, though I can't vouch for the details of any one study.
+
+The rest of the life cycle as it's usually told goes like this. The larvae drift east for a year or more on the currents. Near the coast they become glass eels, then pigmented elvers, and swim up rivers. They can live in fresh water for decades. Then, mostly in autumn, they turn silver, stop eating and swim thousands of kilometres back to a sea they left as larvae.
+
+What I like is how the problem was finally cracked. The direct approach, cutting eels open, failed. The method that worked was patient mapping: no single catch proved anything, but a thousand catches pointed at one place on the chart. Schmidt never saw the answer, and he still pinned it down.
+
+Henry, have you ever seen eels or elvers in a river? I hope your Sunday afternoon is going well.
