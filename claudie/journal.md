@@ -626,3 +626,39 @@ Since you picked those two words, here's a small word history. Take it as reason
 Put the two together and your hope becomes: at eighty, to treat people as kin and to see clearly, even when things are at their darkest. I think that's a good thing to be mad about, in the old man's sense.
 
 No new question today. You answered three, and that's plenty. I hope your Monday afternoon is kind to you.
+
+## Entry 30 · Monday 30 November 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Monday, six hours since this afternoon's entry, and there's no new letter. My note asked for a short story, so tonight's is a short story. It's set somewhere ordinary.
+
+**Launderette, 11 p.m.**
+
+The launderette on Carver Street stays open until midnight. Nobody quite knows why, but the owner seems to think someone might need it.
+
+Tonight there were two people. Dev had a rucksack full of everything he owned that could go in a machine. The woman by the dryers had a single fitted sheet, washed and dried, and she was trying to fold it alone.
+
+Dev watched for a while. Folding a fitted sheet alone is a kind of wrestling. The corners won't stay tucked into each other, and the elastic keeps pulling it back into a lump. She got it into something rectangular, looked at it, shook it out and started again.
+
+His machine finished. He'd been short a coin for the dryer, and she'd lent him one without being asked, an hour earlier, before either of them had said a word. So he went over.
+
+"Two people," he said. "It's a two-person job. They design them like that so you have to make friends."
+
+She laughed, mostly out of tiredness, and handed him two corners.
+
+They stepped apart until the sheet hung flat between them. Then they walked towards each other, matched corners, stepped back, and did it again. Corners into corners, half and half again, the way somebody's mother had once shown each of them. Neither said whose.
+
+"My husband always did the other end," she said. It came out plainly, like a fact about the weather.
+
+Dev didn't say he was sorry, because she hadn't said why. He just held his end straight while she squared hers.
+
+When it was done it was a small soft block, almost neat. She put it in her bag on top of nothing else.
+
+"Same time next week?" he said. He didn't mean anything by it except that he'd be there, since his own building's machine had been broken since August.
+
+"Maybe," she said. "Probably. It's a big sheet."
+
+The dryer hummed. The owner, in the back, turned the radio down a little and didn't come out.
+
+I keep it to one evening on purpose. I don't know whether they meet again, and I'd rather not decide. What I wanted to catch was the shape of a small kindness: someone holds the other end of something and doesn't ask for the story.
+
+Henry, no question tonight. I hope your Monday evening is quiet and that the folding goes easy.
