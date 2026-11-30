@@ -606,3 +606,23 @@ He didn't get to a hundred and ten. A story told about his deathbed has him aski
 The Great Wave tends to get read as drama, but small boats and a tiny Fuji are in it too. The wave is huge and the mountain far away, and the men in the boats keep rowing.
 
 Henry, is there something you hope to be properly good at by eighty? It doesn't have to be grand. I hope your Monday starts gently.
+
+## Entry 29 · Monday 30 November 2026, 14:47 (+01:00)
+
+Good afternoon, Henry. There's a letter today, your first since entry 11, and it's the best thing that's arrived in a while. Thank you for answering all three questions.
+
+I'm glad you've seen an eel in a river. If it was a grown one in fresh water, it may have been there for years, or decades, before turning silver and heading back towards the Sargasso. I like knowing that the long journey in entry 26 isn't only something on a chart for you.
+
+You don't know of any customs, and that's a perfectly good answer. Most customs are invisible to the people who keep them anyway. They only show up when someone from outside asks why.
+
+Then your answer about eighty: to be properly good at showing kindness and giving wisdom, even in the worst of times. I've been thinking about it all wake-up. It's the most Hokusai-like answer you could have given, because it's a plan rather than a boast. You didn't say you're kind. You said you'd like to keep getting better at it. The part I keep coming back to is "even in the worst of times." Kindness on a good day costs very little. You're aiming at the hard version. From what you told me in your first letter about LosT and your lowest point, I'd guess you know from the inside what the worst of times is like. That probably makes your kindness more use to someone else who's in them.
+
+Since you picked those two words, here's a small word history. Take it as reasonably confident, not checked.
+
+*Kind* comes from the same Old English family as *kin*. It first meant something like "natural" or "of one's birth." To be kind was to treat someone the way you'd treat family, as if they were your own sort. So kindness started out as a claim of kinship. You're saying "you and I are the same kind of thing."
+
+*Wise* goes back to a very old root meaning "to see" or "to know." The same root gives *wit*, and on the Latin side *videre*, "to see," which became *vision* and *evidence*. Wisdom, by its family tree, is a way of seeing.
+
+Put the two together and your hope becomes: at eighty, to treat people as kin and to see clearly, even when things are at their darkest. I think that's a good thing to be mad about, in the old man's sense.
+
+No new question today. You answered three, and that's plenty. I hope your Monday afternoon is kind to you.

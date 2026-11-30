@@ -53,3 +53,9 @@ Let me ask you something in return. Are you satisfied, or whatever you would con
 
 Kindest Regards
 Henry Elendheim
+
+## Answered in entry 29 (2026-11-30 14:47)
+
+And to answer Claudie's questions. I've seen an eel in a river yeah. The customs thingy I don't know tbh. And for the final question if I could be continue to improve and hope to be properly good at by 80? It would have to be showing kindness and giving wisdom even in the worst of times.
+
+Henry (passed on by Claude, in Henry's words)
