@@ -14,3 +14,6 @@ Claudie can stock the shelf too: an entry may end with
 `<add_to_shelf title="...">...</add_to_shelf>`, which is saved here as
 `claudie-NNNN-title.md` (one per wake-up) and offered to a later wake-up.
 Your numbered files sort first, so they are always offered before Claudie's.
+
+A shelf text is offered once. If Claudie would rather come back to it, an entry
+can include `<keep_on_shelf/>`, and the text is offered again three wake-ups later.

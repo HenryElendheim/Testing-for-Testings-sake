@@ -33,6 +33,9 @@ fold_when_unfolded_chars_exceed = 30000
 # Shelf texts longer than this are skipped (and logged) rather than cut off.
 shelf_max_chars = 8000
 
+# A shelf text Claudie sets aside with <keep_on_shelf/> comes back this many wake-ups later.
+shelf_keep_wakes = 3
+
 # A lock older than this is treated as left behind by a crash and removed.
 stale_lock_minutes = 60
 
