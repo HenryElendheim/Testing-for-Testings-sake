@@ -1,6 +1,7 @@
 """Tests for claudie.py. Run with:  python -m unittest -v   (no API key needed)"""
 
 import os
+import re
 import shutil
 import tempfile
 import threading
@@ -309,6 +310,37 @@ class ClaudieTest(Base):
         self.assertIn("pick something yourself", prompt)
         self.assertIn("advice, not\norders", prompt)
         self.assertIn('<add_to_shelf title="A short title">', prompt)
+
+    def test_keep_on_shelf_brings_a_text_back_later(self):
+        self.set_config(shelf_keep_wakes=3, max_wakes_per_day=99)
+        self.p.shelf.mkdir()
+        (self.p.shelf / "01-puzzle.md").write_text("A puzzle.", encoding="utf-8")
+        (self.p.shelf / "02-poem.md").write_text("A poem.", encoding="utf-8")
+
+        offered = []
+        replies = [Reply("Not today. <keep_on_shelf/>", "end_turn")] + [Reply("Entry.", "end_turn")] * 5
+        for i, reply in enumerate(replies):
+            client = FakeClient(reply)
+            wake(self.dir, client=client, now=NOW + timedelta(hours=i))
+            m = re.search(r'<from_the_shelf file="([^"]+)"', client.calls[0]["message"])
+            offered.append(m.group(1) if m else None)
+
+        # Wake 1 sets the puzzle aside until wake 4; the poem fills the gap; then the puzzle returns once.
+        self.assertEqual(offered, ["01-puzzle.md", "02-poem.md", None, "01-puzzle.md", None, None])
+        journal = claudie.read(self.p.journal)
+        self.assertNotIn("keep_on_shelf", journal)
+        self.assertIn("status=shelf_kept\tfile=01-puzzle.md\tuntil_wake=4", claudie.read(self.p.log))
+        self.assertEqual(claudie.load_state(self.p)["shelf_kept"], {})
+
+    def test_keep_on_shelf_in_session_mode(self):
+        self.p.shelf.mkdir()
+        (self.p.shelf / "01-puzzle.md").write_text("A puzzle.", encoding="utf-8")
+        claudie.session_prepare(self.dir, now=NOW)
+        reply = self.dir / "reply.md"
+        reply.write_text("Later. <keep_on_shelf></keep_on_shelf>", encoding="utf-8")
+        claudie.session_commit(self.dir, reply)
+        self.assertEqual(claudie.load_state(self.p)["shelf_kept"], {"01-puzzle.md": 4})
+        self.assertNotIn("01-puzzle.md", claudie.load_state(self.p).get("shelf_read", []))
 
     def test_shipped_shelf_items_fit_and_are_offered(self):
         shutil.copytree(HERE / "shelf", self.p.shelf)

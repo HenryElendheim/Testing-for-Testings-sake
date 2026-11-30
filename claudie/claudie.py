@@ -46,12 +46,14 @@ DEFAULT_CONFIG = {
     "keep_unfolded_entries": 5,
     "stale_lock_minutes": 60,
     "shelf_max_chars": 8000,
+    "shelf_keep_wakes": 3,
     "price_input_per_mtok": 0.10,
     "price_output_per_mtok": 0.50,
 }
 
 ENTRY_HEADER = re.compile(r"^## Entry (\d+)\b.*$", re.MULTILINE)
 NOTE_TAG = re.compile(r"<note_to_next_self>(.*?)</note_to_next_self>", re.DOTALL)
+KEEP_TAG = re.compile(r"<keep_on_shelf\s*/?>(?:\s*</keep_on_shelf>)?")
 SHELF_TAG = re.compile(r'<add_to_shelf(?:\s+title="([^"]*)")?\s*>(.*?)</add_to_shelf>', re.DOTALL)
 
 
@@ -193,14 +195,15 @@ def describe_gap(since: datetime | None, now: datetime) -> str | None:
     return " and ".join(parts)
 
 
-def next_shelf_item(paths: Paths, state: dict) -> tuple[str, str] | None:
-    """The first shelf file (by name) Claudie hasn't been offered yet."""
+def next_shelf_item(paths: Paths, state: dict, wake_no: int = 0) -> tuple[str, str] | None:
+    """The first shelf file (by name) that is unread and not set aside until a later wake-up."""
     if not paths.shelf.is_dir():
         return None
     done = set(state.get("shelf_read", []))
+    kept = state.get("shelf_kept", {})
     for f in sorted(paths.shelf.iterdir()):
         if (f.is_file() and f.suffix in (".md", ".txt") and f.name.lower() != "readme.md"
-                and f.name not in done):
+                and f.name not in done and kept.get(f.name, 0) <= wake_no):
             return f.name, read(f).strip()
     return None
 
@@ -437,7 +440,7 @@ def prepare(paths: Paths, config: dict, now: datetime) -> dict:
 
     state = load_state(paths)
     last_wake = datetime.fromisoformat(state["last_wake"]) if state.get("last_wake") else None
-    shelf_item = next_shelf_item(paths, state)
+    shelf_item = next_shelf_item(paths, state, next_no)
     skipped = False
     while shelf_item and len(shelf_item[1]) > config["shelf_max_chars"]:
         # Too long to offer whole. Skip it rather than cut it off mid-text.
@@ -445,7 +448,7 @@ def prepare(paths: Paths, config: dict, now: datetime) -> dict:
             note=f"over shelf_max_chars={config['shelf_max_chars']}")
         state.setdefault("shelf_read", []).append(shelf_item[0])
         skipped = True
-        shelf_item = next_shelf_item(paths, state)
+        shelf_item = next_shelf_item(paths, state, next_no)
     if skipped:
         write(paths.state, json.dumps(state, indent=2) + "\n")
 
@@ -483,8 +486,12 @@ def save_shelf_addition(paths: Paths, now: datetime, entry_no: int, title: str, 
 
 
 def save_entry(paths: Paths, now: datetime, ctx: dict, text: str, stop_reason: str = "end_turn",
-               shelf_max_chars: int = DEFAULT_CONFIG["shelf_max_chars"]) -> tuple[int, str]:
-    """Append the entry, keep the note, save any shelf addition, archive letters, mark the shelf item read."""
+               shelf_max_chars: int = DEFAULT_CONFIG["shelf_max_chars"],
+               shelf_keep_wakes: int = DEFAULT_CONFIG["shelf_keep_wakes"]) -> tuple[int, str]:
+    """Append the entry, keep the note, save any shelf addition, archive letters, and mark the
+    shelf item read, or set it aside for a later wake-up if the entry says <keep_on_shelf/>."""
+    keep = bool(KEEP_TAG.search(text))
+    text = KEEP_TAG.sub("", text)
     text, additions = split_shelf_additions(text)
     body, note = split_note(text)
     next_no = ctx["next_no"]
@@ -507,8 +514,12 @@ def save_entry(paths: Paths, now: datetime, ctx: dict, text: str, stop_reason: s
         paths.note.unlink(missing_ok=True)
     state = load_state(paths)
     state["last_wake"] = now.isoformat(timespec="seconds")
-    if ctx["shelf"]:
+    if ctx["shelf"] and keep:
+        state.setdefault("shelf_kept", {})[ctx["shelf"]] = next_no + shelf_keep_wakes
+        log(paths, now, "shelf_kept", file=ctx["shelf"], until_wake=next_no + shelf_keep_wakes)
+    elif ctx["shelf"]:
         state.setdefault("shelf_read", []).append(ctx["shelf"])
+        state.get("shelf_kept", {}).pop(ctx["shelf"], None)
     write(paths.state, json.dumps(state, indent=2) + "\n")
     return next_no, note
 
@@ -550,7 +561,8 @@ def wake(base: Path = HERE, *, mock: bool = False, client=None, now: datetime | 
             return "refused"
 
         entry_no, note = save_entry(paths, now, ctx, reply.text, reply.stop_reason,
-                                    shelf_max_chars=config["shelf_max_chars"])
+                                    shelf_max_chars=config["shelf_max_chars"],
+                                    shelf_keep_wakes=config["shelf_keep_wakes"])
         fold_reply = maybe_fold(paths, config, client, now)
 
         replies = [reply] + ([fold_reply] if fold_reply else [])
@@ -602,7 +614,8 @@ def session_commit(base: Path, reply_file: Path) -> tuple[str, str]:
     text = read(reply_file).strip()
     if not text:
         raise RuntimeError(f"{reply_file} is empty")
-    entry_no, note = save_entry(paths, now, pending, text, shelf_max_chars=config["shelf_max_chars"])
+    entry_no, note = save_entry(paths, now, pending, text, shelf_max_chars=config["shelf_max_chars"],
+                                    shelf_keep_wakes=config["shelf_keep_wakes"])
     pending_path.unlink()
     log(paths, now, "ok", entry=entry_no, letters=len(pending["letters"]), shelf=pending["shelf"],
         note=("yes" if note else None), model=SESSION_MODEL)

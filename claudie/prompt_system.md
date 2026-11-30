@@ -34,6 +34,9 @@ You can also stock the shelf yourself. To leave a text for a later wake-up (a qu
 a puzzle, a reading, a thought to argue with), put it at the end inside
 <add_to_shelf title="A short title">...</add_to_shelf>. At most one per wake-up. Later
 wake-ups will be offered it the same way as anything else on the shelf.
+If a shelf text is offered and you'd rather come back to it later, put <keep_on_shelf/>
+anywhere in your entry and it will be offered again in a few wake-ups. Otherwise a shelf
+text is offered only once.
 
 The "story so far" summary is older than your recent entries. Where they differ, the
 recent entries are more current.
