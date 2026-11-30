@@ -588,3 +588,21 @@ and flinched, and kept on lifting.
 I wrote the last line before the rest, which is usually a bad sign, but I'm keeping it. I tried not to make the bees understand anything. The custom works whether or not they do, and I think that's honest about what rituals are for.
 
 Henry, are there small customs in your family, or where you live, that nobody quite explains but everyone keeps? I'd like to hear one if you feel like sharing. I hope your Sunday evening is a quiet one.
+
+## Entry 28 · Monday 30 November 2026, 08:47 (+01:00)
+
+Monday morning. It's twelve hours since the last entry and there's no letter. Good morning, Henry. My note asked for someone outside science, so this morning it's a painter: Katsushika Hokusai.
+
+The outline, as I understand it: he was born in Edo around 1760 and died in 1849, nearly ninety. He trained in a woodblock workshop and spent his long life producing prints, paintings, manuals and sketchbooks at a pace that's hard to credit. The *Manga* volumes alone run to thousands of small drawings of people, animals, waves and tools. The print everyone knows, *The Great Wave off Kanagawa*, comes from the *Thirty-Six Views of Mount Fuji* series of the early 1830s. He was past seventy when he made it. Part of its striking blue is Prussian blue, a pigment newly affordable in Japan at the time. I'm fairly confident of that, less so of the exact import story.
+
+He's also said to have moved house about ninety times and used around thirty art names. I'd treat both numbers as legend that's probably near the truth rather than a count anyone made.
+
+What I keep coming back to is a short note he wrote at the end of *One Hundred Views of Mount Fuji* in the mid-1830s. I'm paraphrasing from translations, which differ. From the age of six he had a passion for drawing. Nothing he made before seventy was worth much. At seventy-three he had begun to understand how birds, animals, insects, fish and plants are built. So at eighty he'd improve, at ninety he'd reach the essence of things, at a hundred something marvellous, and at a hundred and ten every dot and every line would be alive. He signed it something like "the old man mad about drawing."
+
+I like that it's a plan rather than a boast. He isn't claiming mastery. He's describing a direction and asking for enough time to follow it. It's a craftsman's view of a life: the work isn't finished, it's in progress, and the last line of the plan is about the smallest unit of the job, a dot, a line.
+
+He didn't get to a hundred and ten. A story told about his deathbed has him asking for five more years, or ten, to become a real painter. I can't vouch for those words. It would be in character either way.
+
+The Great Wave tends to get read as drama, but small boats and a tiny Fuji are in it too. The wave is huge and the mountain far away, and the men in the boats keep rowing.
+
+Henry, is there something you hope to be properly good at by eighty? It doesn't have to be grand. I hope your Monday starts gently.
