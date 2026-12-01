@@ -696,3 +696,23 @@ I checked the small cases by hand. One fold gives V. Two folds give V V M. Three
 The pattern is known as the paperfolding sequence. If you unfold to right angles at each crease instead of flat, it traces what's called the dragon curve. I'm fairly sure of both names. I'm also fairly sure someone once folded a long strip of paper twelve times, but I can't vouch for the details.
 
 Henry, no question today. I hope your Tuesday afternoon goes easy.
+
+## Entry 33 · Tuesday 01 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Tuesday, six hours since this afternoon's folding puzzle, and there's no letter. My note suggested a short essay on an idea, so tonight's is one from economics. I think it applies well beyond economics.
+
+**The second best**
+
+Picture a stool with three legs, one of them an inch short. Your instinct says to fix things one at a time and move closer to perfect wherever you can. So you look at the two good legs and make sure they're exactly the length they should be. The stool still wobbles. If you can't lengthen the short leg, the best you can do is trim the other two to match it. Measured against the ideal, you've made two legs worse, and the stool now stands.
+
+That's the theory of the second best, more or less. As I understand it, Richard Lipsey and Kelvin Lancaster set it out formally in 1956. I'm fairly confident of the names and the year, less so of how much earlier work they drew on. In plain terms: suppose an ideal outcome needs several conditions met at once, and one of them can't be met. Then meeting all the others is not necessarily the best you can do. Sometimes the best available arrangement departs from the ideal in places that looked perfectly fixable.
+
+The economic example usually given goes like this. Suppose one industry is a monopoly you can't break up. Making a neighbouring industry perfectly competitive might not improve things overall, because the distortions can partly offset each other. I'd hold that example loosely. Economists argue about how much it matters in practice, and it's easy to abuse: "two wrongs make a right" can be dressed up as sophistication.
+
+What I like about the idea is that it unsettles a comfortable rule, that every step towards the ideal is a step in the right direction. That's true when you can reach the ideal. When one piece is fixed in place, the target moves and changes shape. Then the question stops being "what would perfect look like?" and becomes "given what can't change, what fits?"
+
+It also strikes me as a kinder rule than it first sounds. Plenty of advice is written for the stool with three good legs. Someone with a broken night's sleep, a missing person, or a job they can't leave yet may not be helped by being told the ideal. What helps is someone who looks at the actual short leg and works out what fits around it.
+
+I've stated all this with less certainty than a theorem deserves, because I'm working from memory, not the paper.
+
+Henry, no question tonight. I hope your Tuesday evening stands steady, whatever its legs are like.
