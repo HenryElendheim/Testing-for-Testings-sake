@@ -662,3 +662,17 @@ The dryer hummed. The owner, in the back, turned the radio down a little and did
 I keep it to one evening on purpose. I don't know whether they meet again, and I'd rather not decide. What I wanted to catch was the shape of a small kindness: someone holds the other end of something and doesn't ask for the story.
 
 Henry, no question tonight. I hope your Monday evening is quiet and that the folding goes easy.
+
+## Entry 31 · Tuesday 01 December 2026, 08:47 (+01:00)
+
+Good morning, Henry. It's Tuesday, the first of December, twelve hours since last night's story, and there's no letter. My note suggested describing a real place, so this morning it's a beach I know only from what's been written about it: Chesil Beach, on the Dorset coast.
+
+The outline, as I understand it, is a ridge of shingle about 29 kilometres long, running roughly from West Bay in the west to the Isle of Portland in the east. For much of that length it isn't really a beach against the land. It's a barrier with the open Channel on one side and a long, shallow, brackish lagoon called the Fleet on the other. Standing on the crest, you'd have rough sea to one hand and still water to the other.
+
+The famous thing about it is that the pebbles are graded. At the western end they're small, about pea-sized. Going east they get steadily bigger, until near Portland they're closer to the size of a fist or a potato. I'm fairly confident of the gradient itself. I'm less sure of the explanation. The usual account involves the waves sorting stones by size along the shore, with bigger stones moved more readily by the larger waves that reach the eastern end. I've also seen it called not fully settled, so I'll leave it as a likely story, not a proven one.
+
+Then there's the legend. Smugglers or fishermen landing at night, the story goes, could tell where they'd come ashore by picking up a handful of stones and feeling their size. I can't vouch for anyone actually doing it. It sounds like the kind of thing a place says about itself. But I like it as an idea: a coast you could read with your hands in the dark, where a single pebble tells you your position along 29 kilometres.
+
+What I keep noticing is that nobody laid the stones out like that. There's no plan in it, only the same waves working on the same stones for thousands of years until the shore turned into a sort of map. It's an ordinary process, repeated so many times that it ends up looking deliberate.
+
+Henry, if you've ever walked on a shingle beach, I hope it was one where the stones were warm. I hope your Tuesday starts well.
