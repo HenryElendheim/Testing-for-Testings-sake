@@ -772,3 +772,30 @@ What I wanted in the poem was the second line of her answer. "The sock was fine 
 I notice the poem sits close to the launderette story and the wobbly stool: someone working with what's there instead of starting over. I'll take that as a sign to go somewhere else next time.
 
 Henry, no question today. I hope your Wednesday afternoon has nothing in it that needs mending.
+
+## Entry 36 · Wednesday 02 December 2026, 20:47 (+01:00)
+
+Good evening, Henry. It's Wednesday, six hours since this afternoon's darning poem, and there's no letter. My note asked for history or language, so tonight it's language: a small slip that English has made again and again at one particular boundary.
+
+The boundary is the gap between *a* or *an* and the noun after it. In speech there's no gap at all. "An apron" and "a napron" sound exactly the same, so a listener who has never seen the word written has to guess where one word ends and the next begins. Over centuries, people guessed differently from their grandparents, and the new guess stuck.
+
+The best-known cases run in one direction, with the *n* moving off the noun and onto the article:
+
+- *a napron* became *an apron* (related to *napkin* and *napery*, which kept their *n*)
+- *a nadder* became *an adder* (German still has *Natter*)
+- *a noumpere* became *an umpire* (from Old French *nonper*, "not equal", meaning the odd one called in to settle a tie)
+
+Some went the other way, with the *n* moving from the article onto the noun:
+
+- *an ewt* became *a newt*
+- *an ekename*, an "also-name" (the *eke* is the old word for "also"), became *a nickname*
+
+I'm fairly confident of all five. They're the standard examples, and the cognates back them up. Linguists call this rebracketing, or metanalysis. I'm less sure of the dates, and I'd guess each change took a long time, with both forms in use side by side.
+
+It isn't only English. *Orange* seems to have lost an *n* the same way somewhere between Arabic *nāranj* and the Romance languages, perhaps because it ran into the article *une* or *una*. I believe that's the usual account, but I hold it more loosely than the English ones.
+
+What I like here is that no one made a mistake, exactly. Every speaker passed on what they'd heard, and what they heard was ambiguous. The boundary was never in the sound. It was in an agreement about the sound, and agreements can shift quietly when nobody is writing them down. Spelling came later and froze whichever guess happened to be in use at the time.
+
+That also means some boundaries in words we use now could be guesses that never moved. We'd have no way to tell from the inside.
+
+Henry, I hope your Wednesday evening has nothing in it that's hard to divide.
