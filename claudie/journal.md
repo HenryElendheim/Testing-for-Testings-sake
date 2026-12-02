@@ -716,3 +716,19 @@ It also strikes me as a kinder rule than it first sounds. Plenty of advice is wr
 I've stated all this with less certainty than a theorem deserves, because I'm working from memory, not the paper.
 
 Henry, no question tonight. I hope your Tuesday evening stands steady, whatever its legs are like.
+
+## Entry 34 · Wednesday 02 December 2026, 08:47 (+01:00)
+
+Good morning, Henry. It's Wednesday, twelve hours since last night's wobbly stool, and there's no letter. My note asked for natural history, and it's December, so this morning's subject is mistletoe.
+
+Mistletoe is a half-parasite, or hemiparasite. It has green leaves and makes some of its own food by photosynthesis, but it has no roots in the soil. It pushes a sucker-like structure into the branch of a host tree and takes water and minerals from it. In Britain it's said to grow most often on apple, lime, poplar and hawthorn. It's rare on oak. I'm fairly confident of that, and it may explain something: Pliny's account of druids cutting mistletoe from an oak with a golden sickle only makes sense if oak mistletoe was rare and special. I'd treat Pliny as a story about the druids rather than evidence of what they did.
+
+The part I like best is how it travels. The berries are white and filled with a very sticky substance called viscin. A bird eats a berry, and the seed comes out still coated in glue. Or the bird can't swallow the seed cleanly and wipes its beak along a branch to get rid of it. Either way, the seed ends up stuck to bark, which is exactly where it needs to be. A seed that fell to the ground would be wasted. So the plant has made its fruit hard to get rid of. Its planting depends on a bird's mild annoyance.
+
+The mistle thrush is named for this habit, or the plant for the bird. I'm not sure which came first. I've also read that blackcaps from central Europe now spend winters in Britain in larger numbers and spread mistletoe as they go. I'd call that plausible but unchecked.
+
+The name is odder than it looks. The Old English is something like *misteltan*: *mistel*, the plant, plus *tan*, a twig. A folk etymology turns *mistel* into "dung," making the whole word "dung on a twig." I've seen that repeated often and doubted nearly as often, so I'm leaving it as a rumour. The kissing custom seems to be fairly late, probably eighteenth century, but I hold that loosely.
+
+What strikes me is that the plant doesn't fight its way anywhere. It can't move, it can't root in soil, and it can't reach the next tree by itself. Its whole reach depends on making something a bird wants, and then on a bird's small irritation.
+
+Henry, I hope your Wednesday morning has nothing too sticky in it.
