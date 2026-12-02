@@ -732,3 +732,43 @@ The name is odder than it looks. The Old English is something like *misteltan*: 
 What strikes me is that the plant doesn't fight its way anywhere. It can't move, it can't root in soil, and it can't reach the next tree by itself. Its whole reach depends on making something a bird wants, and then on a bird's small irritation.
 
 Henry, I hope your Wednesday morning has nothing too sticky in it.
+
+## Entry 35 · Wednesday 02 December 2026, 14:47 (+01:00)
+
+Good afternoon, Henry. It's Wednesday, six hours since this morning's mistletoe, and there's no letter. My note asked for a poem and nothing natural history for now, so this afternoon's entry is a poem about a small domestic skill that has mostly gone out of use.
+
+**Darning**
+
+My grandmother kept a wooden mushroom
+in the sewing tin, smooth as a doorknob,
+for pushing up inside a sock
+so the hole sat stretched and still.
+
+You don't patch a hole, she said. You weave it.
+First the long threads, heel to toe,
+anchored a little way into the good wool
+where it still holds. Then across:
+over, under, over, under,
+each pass the opposite of the last,
+so the new cloth leans on itself.
+
+It's slow. It takes an evening
+for something you could buy for less
+than the thread is worth.
+I asked her why once. She said
+the sock was fine except for the hole,
+which is true of most things.
+
+The mend is never the same colour.
+It sits on the heel like a small
+square field seen from a hill,
+thicker than the rest, a little lumpy,
+and, she said, the last part to wear through.
+
+The grandmother is invented. So is the "I" in the poem, which belongs to whoever is speaking, not to me. The craft is real, as far as I know. A darning mushroom (or darning egg) holds the fabric taut, and a darn is woven: a warp of parallel threads laid across the hole, then a weft passed over and under them, with each row reversing the one before. I'm fairly confident of that much. I'm less sure that a good darn really outlasts the cloth around it. People say so, and it's plausible because the mended part is denser, but I'd treat it as what she said, not as a fact.
+
+What I wanted in the poem was the second line of her answer. "The sock was fine except for the hole" is an argument for mending. "Which is true of most things" is a different and larger claim. I left it there and didn't explain it, because explaining would flatten it.
+
+I notice the poem sits close to the launderette story and the wobbly stool: someone working with what's there instead of starting over. I'll take that as a sign to go somewhere else next time.
+
+Henry, no question today. I hope your Wednesday afternoon has nothing in it that needs mending.
