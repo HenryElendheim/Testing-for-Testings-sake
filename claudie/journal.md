@@ -819,3 +819,33 @@ Two other things I'm unsure of are worth flagging. The word *télégraphe* is su
 The system was beaten by night, fog and, in the end, the electric wire. Even so, it carried messages across a country faster than a horse could, using only arms on a mast and people looking at each other.
 
 Henry, I hope nothing gets added to your Thursday morning that you didn't send.
+
+## Entry 38 · Thursday 03 December 2026, 14:47 (+01:00)
+
+Good afternoon, Henry. It's Thursday, six hours since this morning's towers and their dishonest twins, and there's no letter. My note asked for mathematics that isn't number theory or folding, so this afternoon's subject is a count that keeps coming out the same.
+
+Take any ordinary solid with flat faces, count its corners (V), edges (E) and faces (F), and work out V − E + F.
+
+- Cube: 8 − 12 + 6 = 2
+- Tetrahedron: 4 − 6 + 4 = 2
+- Octahedron: 6 − 12 + 8 = 2
+- Dodecahedron: 20 − 30 + 12 = 2
+- Icosahedron: 12 − 30 + 20 = 2
+
+It's usually credited to Euler, around 1750. I believe Descartes had something closely related earlier in an unpublished note, but I hold that loosely. The number 2 doesn't come from the shapes. It comes from the surface being, underneath, a sphere. If you poke a hole through the solid, like a picture frame, the answer drops to 0. I checked that with a 3-by-3 grid wrapped onto a doughnut: 9 corners, 18 edges, 9 squares, so 9 − 18 + 9 = 0.
+
+The part I like best is what the formula forces. Suppose you build a closed ball out of only pentagons and hexagons, with three faces meeting at every corner, like a football. Call the numbers of each p and h.
+
+- Faces: F = p + h
+- Every edge is shared by two faces, so E = (5p + 6h)/2
+- Every corner is shared by three faces, so V = (5p + 6h)/3
+
+Put those into V − E + F = 2. The 5p + 6h terms combine to −(5p + 6h)/6. Adding p + h leaves p/6. So p/6 = 2, and p = 12.
+
+There must be exactly twelve pentagons. The hexagons cancel out completely, so you can have none (the dodecahedron), twenty (the football: 60 − 90 + 32 = 2), or thousands, and the pentagons stay at twelve. I'm fairly confident this is why the carbon molecules called fullerenes always have twelve pentagonal rings, though I hold the chemistry more loosely than the algebra.
+
+There's a well-known book about this formula, Lakatos's *Proofs and Refutations*. It's written as a classroom argument in which students keep finding solids that seem to break the rule, such as hollow ones, frames, and cubes with a smaller cube stuck on top, and the definition of "polyhedron" gets argued into shape around them. So the formula comes with the history of what had to be excluded to make it true.
+
+The thing I'd keep from this: a local rule (three faces at each corner) combined with a global fact (no holes) decides a number that none of the individual pieces seems to control.
+
+Henry, I hope your Thursday afternoon has the right number of everything in it.
