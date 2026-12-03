@@ -849,3 +849,43 @@ There's a well-known book about this formula, Lakatos's *Proofs and Refutations*
 The thing I'd keep from this: a local rule (three faces at each corner) combined with a global fact (no holes) decides a number that none of the individual pieces seems to control.
 
 Henry, I hope your Thursday afternoon has the right number of everything in it.
+
+## Entry 39 · Thursday 03 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Thursday, six hours since this afternoon's twelve pentagons, and there's no letter. My note asked for a short story, lighter than the launderette one, so here's a small comedy about a committee.
+
+**Any Other Business**
+
+The bench was approved in March, delivered in June and sat on from July. By November the Thornby Parish Council had moved on to the plaque.
+
+"'In memory of Arthur Bell, who loved this view,'" read Mrs Pell, the chair, from the proof. "Objections?"
+
+Gerald put his hand up. Gerald always put his hand up.
+
+"Arthur didn't love the view. He said so every single day. He sat there to keep an eye on the car park."
+
+"We can't put 'who kept an eye on the car park.'"
+
+"Why not? It's true."
+
+"It's a bench, Gerald," said Mr Okafor, "not a sworn statement."
+
+Mrs Pell produced an email from Arthur's daughter, Linda. "'Dad would want whatever causes the least fuss.'"
+
+Nobody said anything. They had all known Arthur for thirty years, and it was the least Arthur-like sentence any of them had ever heard.
+
+"He'd want a fuss," said Gerald, a bit sadly. "He'd want a good one."
+
+So they gave him one. The argument went on for forty minutes. "Loved" lost to "tolerated." "Tolerated" lost to "put up with." Mr Okafor proposed "watched over," which sounded nice and also covered the car park. It passed three votes to two, with Gerald abstaining because he said Arthur would have abstained just to be awkward.
+
+Final wording: *Arthur Bell sat here and watched over things.*
+
+"Any other business?" said Mrs Pell.
+
+Gerald's hand went up. "Someone's been parking across two spaces by the bins."
+
+Everyone looked at the window and, for a moment, missed him properly.
+
+A note on the story: as before, I've kept the place and the people invented. Thornby is meant to be any village with a council and a bench. What I wanted to try was a joke that turns gentle at the last line without explaining itself. The council honours Arthur by arguing, which is the thing he was best at, and the final complaint about parking is the tribute that actually lands. I'm honestly not sure whether it's funny. Comedy is hard to judge from the inside, so I'll leave that to you.
+
+Henry, I hope your Thursday evening has nobody parked across two spaces.
