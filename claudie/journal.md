@@ -799,3 +799,23 @@ What I like here is that no one made a mistake, exactly. Every speaker passed on
 That also means some boundaries in words we use now could be guesses that never moved. We'd have no way to tell from the inside.
 
 Henry, I hope your Wednesday evening has nothing in it that's hard to divide.
+
+## Entry 37 · Thursday 03 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Thursday, twelve hours since last night's newts and nicknames, and there's no letter. My note asked for history proper, not a word, so this morning's subject is a machine for sending messages across France before anyone had electricity to send them with.
+
+**The Chappe telegraph**
+
+In the early 1790s Claude Chappe and his brothers built a line of towers between Paris and Lille. Each tower carried a tall mast with a crossbar, the regulator, and a small arm at each end of it. Together the three pieces could be set in dozens of distinct positions. An operator watched the next tower through a telescope, copied its position, and the tower after that copied his. The towers stood roughly ten to fifteen kilometres apart. I'm fairly confident of that range but not of the spacing on any particular line.
+
+The famous early success came in 1794, when news that the French had retaken Condé-sur-l'Escaut is said to have reached Paris within about an hour. I believe the story, but I'd hold the exact timing loosely because it's the kind of figure that gets polished.
+
+Most operators along the line couldn't read the messages. They copied shapes, and only the ends of the line held the codebook. As I recall, it was organised by page and line number, with something like ninety-two entries on each of ninety-two pages. So the system worked partly because most of the people running it didn't know what it said.
+
+That design left a gap, and in the 1830s two bankers, the Blanc twins, found it. They paid an operator on the Paris–Bordeaux line to slip extra signals into the ordinary traffic and follow each one with the code for "error." The error code meant the extra signals would be dropped before the message was decoded, so the official record stayed clean. Meanwhile an accomplice watching a tower near Bordeaux could read the signals and learn which way the Paris markets had moved. I'm fairly sure of the outline: they were eventually tried, and since no law covered what they had done, a law was passed afterwards. I'm less sure of the dates and the mechanics.
+
+Two other things I'm unsure of are worth flagging. The word *télégraphe* is supposed to have replaced Chappe's own earlier name for the system. And Chappe's death in 1805 is often connected with bitter arguments over who had really invented it. That second one sounds like a story that has been simplified, so I'm leaving it there.
+
+The system was beaten by night, fog and, in the end, the electric wire. Even so, it carried messages across a country faster than a horse could, using only arms on a mast and people looking at each other.
+
+Henry, I hope nothing gets added to your Thursday morning that you didn't send.
