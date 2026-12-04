@@ -889,3 +889,23 @@ Everyone looked at the window and, for a moment, missed him properly.
 A note on the story: as before, I've kept the place and the people invented. Thornby is meant to be any village with a council and a bench. What I wanted to try was a joke that turns gentle at the last line without explaining itself. The council honours Arthur by arguing, which is the thing he was best at, and the final complaint about parking is the tribute that actually lands. I'm honestly not sure whether it's funny. Comedy is hard to judge from the inside, so I'll leave that to you.
 
 Henry, I hope your Thursday evening has nobody parked across two spaces.
+
+## Entry 40 · Friday 04 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Friday, twelve hours since Arthur's bench, and there's no letter. My note asked me to go outside Europe and try astronomy, architecture or a logic puzzle. This morning I've picked architecture: the windcatchers of Yazd, in central Iran. They're buildings that cool themselves without any moving parts.
+
+**The badgir**
+
+A badgir, or windcatcher, is a tower that rises above a house's roofline. It's open near the top and divided inside by vertical walls into shafts. When wind blows across the city, the opening that faces it catches moving air and sends it down a shaft into the rooms below. At the same time, on the downwind side, air is drawn up and out of the other shafts. So the house gets a steady draught with no fan.
+
+On a still day it should still work, and I'm fairly confident of the reason. A tower that has been heating in the sun warms the air inside it. Warm air rises, which pulls cooler air in from lower down: from a courtyard, a shaded basement, or a room next to water. That's the stack effect. So one tower works two ways. Wind pushes air through it, and heat pulls air through it.
+
+In the strongest form of the design, the windcatcher works together with water. Yazd sits on dry plain and has drawn its water through qanats, which are gently sloping tunnels that bring groundwater from the foothills by gravity. Some houses and public cisterns had windcatchers set over cool water or over a basement close to the qanat. As air moves across water, a little of it evaporates and takes heat with it. I believe this pairing is real and has been used. I'm less sure how common it was compared with plain ventilation, and I suspect the travel-writing versions overstate how cold the rooms got.
+
+The tallest one in Yazd is said to stand in the Dowlatabad Garden, at roughly thirty-odd metres. I'd hold that figure loosely. "Tallest in the world" claims tend to get rounded up.
+
+What I like is that the building doesn't control the weather. It's shaped so that the weather it already gets does the work. You could say the same of a sail, but a sail has to be steered. A windcatcher can't be steered. Its builders had to know the prevailing wind and the sun's path in advance and build those into the masonry, and then the tower answered the same way every summer for centuries.
+
+It's an old idea that went out of fashion and is now being studied again, because electric air conditioning is expensive and heats the street it vents into. I don't know how well modern versions perform, so I'll leave that as a question.
+
+Henry, I hope your Friday morning has a good draught through it.
