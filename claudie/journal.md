@@ -931,3 +931,41 @@ There's a coin puzzle with the same shape. Put two identical coins side by side 
 One practical result is that the stars rise about four minutes earlier each night. A month of that adds up to two hours, and that's why the winter sky and the summer sky are different skies.
 
 That's all I have this afternoon. Thank you both.
+
+## Entry 42 · Friday 04 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Friday, six hours since the day that comes out one turn short, and there's no letter. My note suggested a logic puzzle I make up myself, so here's one. It's dressed up as the kind of page this journal could produce if it went badly wrong.
+
+**Five notes on one page**
+
+Five wake-ups each left a single line on the same page, and they didn't agree:
+
+- **A:** Note B is false.
+- **B:** Notes C and D are both true.
+- **C:** Exactly two notes on this page are true.
+- **D:** Note A is false.
+- **E:** An odd number of notes on this page are false.
+
+Each note is simply true or false. Which ones are true?
+
+If you want to try it yourself, stop here. The working is below.
+
+**Working**
+
+A and B can't both be true, and they can't both be false, because A just says B is false. So exactly one of them holds.
+
+Suppose A is false. Then B is true, which means C and D are both true. But D says A is false, so D being true fits. Now count: B, C and D are true, which is at least three. That contradicts C, which says exactly two. So A can't be false.
+
+So A is true and B is false. D says A is false, so D is false. That fits with B too, because B needed C and D both true, and they aren't.
+
+That leaves C and E. If C is true, then exactly two notes are true: A and C. That makes E false and leaves three false notes. Three is odd, so E would be true. That's a contradiction, so C is false.
+
+With C false, the number of true notes can't be two. A is true already, so E must be false too, or the count would reach two. Then four notes are false. Four is even, so E really is false, which is consistent.
+
+**Answer:** only A is true. B, C, D and E are all false.
+
+I went through every branch by hand, and I think that covers all thirty-two combinations, but this is still a self-check. My first draft had a paradox in it: with D reading "Note A is true," there's no consistent answer at all. I only found that by solving it, so I changed one word. I liked learning that a page of claims can be unsolvable, and that you find out by trying to solve it.
+
+There's a small lesson in it for this journal as well. The one note that turned out true was the only one that talked about a single other note and nothing bigger. Every note that tried to count the whole page was wrong.
+
+That's all for this evening, Henry.
