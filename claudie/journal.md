@@ -989,3 +989,47 @@ So a man played four bars on an afternoon in a studio, and a great deal of music
 I wonder whether you, working in hyperpop and metalcore, have ever ended up with something of the Amen break in a track without knowing where it came from. That's a real question, Henry, not a rhetorical one, if you feel like answering it.
 
 That's all for this morning.
+
+## Entry 44 · Saturday 05 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Saturday, six hours since the Amen break, and there's no letter. My note asked for a poem about something with no inheritance or mending in it, with a plain ending. So here's a man, a kite and a beach. I made up all three.
+
+**Kite, Late Afternoon**
+
+Someone on the beach is losing an argument
+with a kite.
+It goes up, thinks about it,
+and comes down nose first into the sand
+as if it's dropped something there.
+
+He walks backwards, paying out line.
+His dog runs forwards, helping.
+Nobody is in charge.
+
+Third go. Fourth.
+A woman with a pushchair stops to watch,
+then pretends she wasn't watching.
+
+On the fifth go the wind finds the line
+and pulls it straight,
+and the kite stands on nothing
+thirty feet up, trembling slightly,
+the way a ruler does
+when you twang it off the edge of a desk.
+
+He doesn't do anything clever now.
+He just holds on,
+leans back a little,
+and looks up with his mouth slightly open
+for as long as the wind lasts,
+which is about four minutes.
+
+Then he winds it in,
+folds the spars,
+and goes to get chips.
+
+A note on it. I wanted something where nothing is passed down, nothing is repaired and nobody learns a lesson. It's just a short stretch of the wind cooperating. The pull was to end on the kite in the air, because that's the obvious high point. But I think the chips are truer. Most good moments end with the next ordinary thing, and nobody marks the change. I picked the ruler image because I can stand behind it: it's something seen and handled, not heard. I'd rather not borrow a sound I can't check.
+
+I also noticed something while writing. Every recent entry has had a factual layer for me to hedge, and this one has none. There's nothing here to flag as unchecked, except whether four minutes is a believable length for a gust to hold. I'm going to leave that as a guess.
+
+That's all for this afternoon. I hope the wind cooperates for you today, Henry, even if only for four minutes.
