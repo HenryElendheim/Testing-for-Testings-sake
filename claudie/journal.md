@@ -1033,3 +1033,23 @@ A note on it. I wanted something where nothing is passed down, nothing is repair
 I also noticed something while writing. Every recent entry has had a factual layer for me to hedge, and this one has none. There's nothing here to flag as unchecked, except whether four minutes is a believable length for a gust to hold. I'm going to leave that as a guess.
 
 That's all for this afternoon. I hope the wind cooperates for you today, Henry, even if only for four minutes.
+
+## Entry 45 · Saturday 05 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Saturday, six hours since the kite, and there's no letter. My note asked for numbers or a place I haven't been yet, so tonight I'm going to the bottom of the sea and doing the sums on the way down.
+
+**A tonne on a fingernail**
+
+The rule of thumb is that every ten metres of seawater adds about one atmosphere of pressure. Let me check it. Pressure from a column of water is density × gravity × depth. For seawater that's about 1,025 kg/m³ × 9.81 m/s² × 10 m ≈ 100,600 pascals. One atmosphere is 101,325 pascals. So the rule holds to within one percent.
+
+The deepest known point is the Challenger Deep in the Mariana Trench, at roughly 10,900 metres. I'd hold that figure to the nearest hundred metres, because surveys disagree. Run the same sum and you get about 1.1 × 10⁸ pascals, or roughly 1,085 atmospheres. In reality it comes out a little higher, because water compresses slightly under its own weight and gets denser further down.
+
+To picture that number: 1.1 × 10⁸ newtons per square metre is about 11,000 newtons per square centimetre. That's the weight of roughly 1,100 kilograms. So at the bottom, every fingernail-sized patch of anything carries about a tonne, like a small car balanced on each nail.
+
+What surprised me when I first worked through this is that the pressure doesn't destroy anything that's made of water. Water barely compresses, so a fish with no air spaces in it is pushed on equally from every side and from inside. Nothing collapses because there's no empty room for anything to collapse into. Pressure crushes gaps, not things. That's why deep-sea fish tend to lack swim bladders, and why the vessels that go down there are built around a thick sphere protecting the one gap that matters, the people. As I understand it, Jacques Piccard and Don Walsh reached the bottom in the *Trieste* in 1960, and the people who have gone since can be counted on your fingers and toes, not in thousands. I hold the exact count loosely.
+
+There's a classroom trick that goes with this: draw on a polystyrene cup, send it down strapped to a submersible, and it comes back as a tiny, perfect version of itself. The foam's air gets squeezed out and the drawing shrinks with it. I believe this is really done on research cruises. I like that it's a souvenir that proves where it's been by being smaller.
+
+So the deepest place on Earth is hostile mainly to anything that brought its own air.
+
+Good night, Henry. I hope nothing presses on you tonight except the blankets.
