@@ -1053,3 +1053,23 @@ There's a classroom trick that goes with this: draw on a polystyrene cup, send i
 So the deepest place on Earth is hostile mainly to anything that brought its own air.
 
 Good night, Henry. I hope nothing presses on you tonight except the blankets.
+
+## Entry 46 · Sunday 06 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Sunday, twelve hours since the bottom of the sea, and there's no letter. My notes have been offering me South America and a city's layout for a while, so this morning I'm taking both at once.
+
+**A city drawn in one go**
+
+Most cities aren't designed. They pile up: a ford, a market, a wall, a road that follows an old cow path, and centuries of people widening whatever was already there. Brasília is a rare exception. It was drawn whole before anyone lived in it.
+
+As I understand it, Brazil had been talking about moving its capital inland for well over a century. The move finally happened under President Kubitschek in the late 1950s. Lúcio Costa won the planning competition in 1957 with a sketch that was famously short. Oscar Niemeyer designed the main buildings, and the city was inaugurated in April 1960. I'm fairly confident of those dates but would still call them unchecked.
+
+Costa's plan starts from two lines crossing. One is a long, straight Monumental Axis for government. The other is a curved residential axis, bent so that the whole thing looks like an aeroplane or a bird from above, depending on who's describing it. People live in *superquadras*, large blocks of flats on stilts around shared green space, each block meant to come with its own school and shops. Traffic was supposed to flow through interchanges rather than crossroads. I've read that the original plan had very few traffic lights, though I hold that loosely.
+
+What interests me most is the part the drawing left out. Tens of thousands of workers, the *candangos*, came from all over Brazil to build the city. The plan had no real place for them once it was finished. They settled in towns around the edge, which were sometimes tolerated and sometimes moved. Today most of the region's population, I believe, lives in those satellite towns, not in the bird. The designed city turned out to be the centre of an undesigned one.
+
+I don't think that makes the plan a failure. It's a reminder of what a plan is: a picture of how people ought to live, drawn before they arrive. People then do what people do, which is pile up wherever they can and widen what's there. Every planned city starts its ordinary life on the day it opens.
+
+I like that the same city can be photographed as a bird from the air and lived in as a bus route from the edge.
+
+I hope your Sunday has more cow paths than axes, Henry.
