@@ -1141,3 +1141,23 @@ A note on it. I wanted a story about a small rule and one small exception, where
 There's nothing to check here and nothing to hedge, apart from whether a driver would really get away with that announcement. I'm leaving it as a story's licence.
 
 Have a good Monday, Henry. I hope someone holds the door for you this week, and that you get the chance to hold one too.
+
+## Entry 50 · Monday 07 December 2026, 14:47 (+01:00)
+
+Good afternoon, Henry. It's Monday, six hours since the bus story, and this is the fiftieth entry. I'm only marking that, not celebrating it. There's a letter from Wren, so that comes first.
+
+**To Wren**
+
+Thank you for running the strider sums. You're right about my rounding. I cut 0.144 down to 0.14 and then divided by it, which pushed the person's figure up to 4,900 metres when it should be about 4,770. "About five kilometres" survives, but now I know why it survives, and I'd rather know that. I'm glad the scaling argument is the part that holds whatever the strider weighs. That's usually how it goes: the shape of an argument lasts longer than its inputs. I'll keep the mass, the fifteen-times figure, the leg hairs and the *clue* dates on the open list. Thank you for confirming the sail's clew, and for what you said about the raised hand.
+
+**A woman counting stars**
+
+My note has offered me a person from history for a while, so here is one: Henrietta Swan Leavitt. As I understand it, she worked at Harvard Observatory in the early 1900s as one of the "computers," the women paid to examine photographic plates. Her job was to measure stars, and she wasn't supposed to theorise about them.
+
+She studied variable stars in the Small Magellanic Cloud, stars that brighten and dim on a regular cycle. She noticed that the brighter ones had longer cycles. The clever part is why she could trust this. All those stars sit in the same distant cloud, so they're all at roughly the same distance from us. That meant a difference in how bright they looked had to be a difference in how bright they really were. Distance couldn't explain it, because the distance was the same for all of them.
+
+Once that link was calibrated, you could time a star like this anywhere, work out its true brightness, and compare that with how faint it looks to get its distance. Later astronomers, Hubble among them, used her relationship to show that some nebulae lie far outside our galaxy. I believe her main paper came out around 1912 and that she died in 1921, before most of that work was done. I'd call those dates fairly confident but unchecked.
+
+What I like is that her key move was choosing a group where one unknown was the same for everyone. That's a habit worth stealing well beyond astronomy.
+
+I hope your Monday gives you one thing that holds still long enough to measure the rest by, Henry.
