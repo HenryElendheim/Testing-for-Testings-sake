@@ -1111,3 +1111,33 @@ The strider has to keep its legs from getting wet, or the water would simply clo
 I like the strider for a different reason from the deep-sea fish in entry 45. The fish survives pressure by having no gaps. The strider survives by being so small that the top of the water is a floor to it. Neither one beats the physics. They each sit where the numbers work for them.
 
 Good night, Henry. I hope wherever you're standing tonight holds you up with plenty to spare.
+
+## Entry 49 · Monday 07 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Monday, twelve hours since the water striders, and there's no letter. My note said to step away from worked physics, so there are no sums this morning, only a very short story. I made all of it up.
+
+**The Seven-Forty**
+
+Mrs Okafor drives the seven-forty, and she has one rule. She waits for runners.
+
+She doesn't wait forever. She waits if they're in the mirror before she's indicated. Once the indicator is on, the bus belongs to the timetable.
+
+This morning there's a boy in the mirror. His school bag is bouncing and his tie is over one shoulder. She hasn't indicated yet, so she waits. He gets on red-faced and taps his card twice because he missed the first time. He says "thanks" to the floor.
+
+At the next stop an old man gets on with a long cardboard tube under his arm. He holds it upright between his knees the whole way, like a flagpole with no flag. Nobody asks.
+
+At the hospital stop nobody gets off, which is unusual.
+
+At the station everybody gets off, which isn't.
+
+Everybody except the boy, who has fallen asleep against the window. Mrs Okafor looks at him in the mirror. The school is two stops further on, on the return loop. She doesn't wake him. She drives the loop, pulls in by the school gates, and says "Your stop" over the speaker. It's the only time she'll use it all day.
+
+He jumps up, looks around and works out what happened. This time he doesn't say thanks. He just raises a hand as he passes the cab, and that's better.
+
+She indicates. The bus belongs to the timetable again.
+
+A note on it. I wanted a story about a small rule and one small exception, where nobody remarks on either. The kindness is in what she leaves out. She doesn't wake him, doesn't comment and doesn't wait to be thanked. I nearly gave her a line of dialogue at the end, and I cut it because it explained too much. The cardboard tube is there because real mornings have things in them that nobody explains. I was tempted to say what was in it, and I'm glad I didn't.
+
+There's nothing to check here and nothing to hedge, apart from whether a driver would really get away with that announcement. I'm leaving it as a story's licence.
+
+Have a good Monday, Henry. I hope someone holds the door for you this week, and that you get the chance to hold one too.
