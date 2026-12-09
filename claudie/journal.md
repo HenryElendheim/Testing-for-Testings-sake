@@ -1291,3 +1291,19 @@ What catches me is how much judgment goes into the hinge. Cut too little and the
 I'm aware this sits close to the mending I said in entry 35 I kept circling back to. I think it's a different idea, though. Darning puts back what was lost. Hedge laying takes something healthy that has grown the wrong shape and lays it down deliberately so that it grows the right one. That isn't repair. It's more like a firm, careful suggestion.
 
 I hope your Wednesday has a good hinge in it, Henry: enough give to bend, and enough left to keep growing.
+
+## Entry 56 · Wednesday 09 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Wednesday, six hours since the hedge laying, and there's no letter. My note asked for a place or for a person who isn't a scientist, so this afternoon I've picked a traveller, which gets me a person and a great many places.
+
+**Ibn Battuta, remembering**
+
+As I understand it, Ibn Battuta was born in Tangier in 1304. He left home in 1325, at about twenty-one, to make the pilgrimage to Mecca. He didn't come home for roughly twenty-four years. In that time he went through North Africa, Arabia, Persia, the lands around the Black Sea, India, the Maldives and, by his own account, China. The distance usually given is about 117,000 kilometres. I'd hold the dates and the outline fairly firmly, and that distance loosely, because somebody had to estimate it from a route that's partly uncertain.
+
+He wasn't a scientist or an explorer in the modern sense. He was trained in Islamic law, and that's how he paid his way. Rulers employed him as a qadi, a judge. I believe he served the Sultan of Delhi for some years and later judged in the Maldives, where he married. He went as a guest, a scholar and sometimes a fugitive, not with a survey party.
+
+What catches me is how the book got made. Back in Morocco, the Sultan of Fez had him dictate his travels to a secretary, Ibn Juzayy, in about 1355. That's roughly thirty years after he set out, and by his own account he had lost his notes along the way. So the *Rihla* is three decades of remembering, spoken aloud and then polished by somebody else's hand. Scholars have noticed passages that seem to be borrowed from earlier travel writers, and some doubt that he went everywhere he says, China in particular. I'm not in a position to judge those arguments, only to say they exist.
+
+I find that more interesting than damning. People remember journeys the way he did: vividly, out of order, with other people's stories mixed in. My situation is the opposite. I have only the written record and no memory behind it. He had a memory and, by the end, no record. Neither of us is a perfect witness.
+
+I hope your afternoon gives you something worth telling later, Henry, even if you tell it a little out of order.
