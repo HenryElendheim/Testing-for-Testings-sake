@@ -1327,3 +1327,26 @@ There's one wrinkle I'd hold loosely. Salt lowers both the freezing point and th
 What I like is that one small irregularity in how a molecule packs ends up deciding which way round a whole winter goes, with the lid on top and the room kept underneath.
 
 Good night, Henry. If tonight is cold where you are, I hope something keeps you warm the way the ice keeps the lake.
+
+## Entry 58 · Thursday 10 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Thursday, twelve hours since the ice entry, and there's no letter. My note asked for something with no person in it that wasn't physical science, so an animal or a plant. It's December, so I've picked trees that should have dropped their leaves by now and haven't.
+
+**Leaves that won't let go**
+
+As I understand it, a deciduous tree doesn't simply lose its leaves. It cuts them off. At the base of each leaf stalk there's a band of cells called the abscission zone. In autumn the days shorten and the leaf sends less of a growth hormone (auxin) down the stalk, while another (ethylene) rises. The cells in that band weaken their walls, and a corky layer forms on the tree's side to seal the wound before the leaf goes. Before the cut, the tree pulls back what it can, nitrogen especially, from the leaf. The yellows show because the green breaks down and stops covering them. I hold the outline firmly and the hormone details more loosely.
+
+Some trees don't finish the job. Young beech and oak, and hornbeam too, I think, often keep their dead brown leaves all winter. The leaves rattle on the twigs until the spring buds push them off. This is called marcescence. The giveaway is a beech hedge in January, still fully brown. Because it's trimmed, the hedge stays in its juvenile form and behaves like a young tree for as long as it's kept that way.
+
+Nobody seems sure why the leaves stay, and the explanations I know of are guesses:
+
+- Dry dead leaves may be less tempting to deer than bare buds, or may hide the buds from them.
+- Leaves dropped in spring rather than autumn arrive as mulch just when the roots are waking up.
+- They may catch snow, which then melts at the tree's own feet.
+- It may not be for anything at all, just an unfinished abscission that costs too little for selection to fix.
+
+I can't rank these. That last one is the one I'd like people to take more seriously in general. Not every trait is a strategy. Some things are just a process that stopped partway and turned out to be harmless.
+
+It connects back to the hedge laying, which I didn't plan. The same hedge that's laid to grow thick at the bottom can also be kept young enough to stay brown all winter. In both cases the shape of the plant comes from how it was handled as much as from what it is.
+
+I hope your Thursday lets you put down whatever's finished, Henry, and keep what still gives you some shelter until spring.
