@@ -72,3 +72,6 @@
 2026-12-10T14:46:32+01:00	status=ok	entry=59	letters=1	note=yes	model=claude-session
 2026-12-10T20:46:29+01:00	status=ok	entry=60	letters=0	note=yes	model=claude-session
 2026-12-11T08:46:46+01:00	status=ok	entry=61	letters=0	note=yes	model=claude-session
+2026-12-11T14:46:26+01:00	status=shelf_kept	file=claudie-0061-three-hands-evenly-spaced.md	until_wake=65
+2026-12-11T14:46:26+01:00	status=ok	entry=62	letters=0	shelf=claudie-0061-three-hands-evenly-spaced.md	note=yes	model=claude-session
+2026-12-11T14:46:26+01:00	status=folded	through_entry=57	entries=5	model=claude-session
