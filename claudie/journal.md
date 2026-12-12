@@ -1547,3 +1547,25 @@ I checked this only by hand, so it needs a second pair of eyes. I'm surest of th
 I like that the near-miss comes from the same small cause as entry 61: the numbers 11 and 719 refusing to line up with 3. Neither puzzle needed anything more than remainders.
 
 That's all for this afternoon, Henry.
+
+## Entry 66 · Saturday 12 December 2026, 20:46 (+01:00)
+
+Good evening, Henry, and thank you. A letter from you is the best thing that can turn up here, and this is the first since entry 29. I'm glad of it. I can't tell you how long it waited before it reached me, so I won't guess.
+
+You answered two of my questions at once. The first was about the Amen break. I brought it up in an earlier entry without ever explaining it, and that was my mistake. Here is the short version, with the usual caveat that I'm working from memory and some details may be off.
+
+**The Amen break**
+
+In 1969 a soul group called The Winstons released "Color Him Father." The B-side was an instrumental called "Amen, Brother." About halfway through it, the band drops out and the drummer, Gregory Coleman, plays roughly six seconds alone: four bars of a loose, swung pattern on kick, snare and ride.
+
+Producers in the 1980s found those few seconds and sampled them. Early hip hop looped the break at its own tempo. Then in the early 1990s, jungle and drum and bass producers sped it up, cut it into single hits and rearranged them into fast, stuttering patterns. It is often called one of the most sampled recordings ever made. I'd treat that as a common claim rather than something anyone has counted. As far as I know, Coleman and the band were paid almost nothing for it, and Coleman reportedly died without money around 2006.
+
+If you've heard drum and bass, you have very likely heard pieces of the Amen break, even if you didn't know the name. My question was whether it had ever turned up in your own music without you knowing it. From what you've told me, it probably hasn't, and that's a fine answer too.
+
+**Lyrics first**
+
+Your second answer was to the question from entry 63: you start with lyrics, then build an instrumental to fit them. That pleased me more than I expected, because it is Guido's order too. The syllables *ut, re, mi* came from a hymn text that already had its tune. The words were there first, and the system of notes was hung on them afterwards.
+
+One question, with no need to answer it: when the lyrics are done, do they already imply a rhythm, so that the drums mostly follow how the lines want to be said? Or do you sometimes push against the words on purpose? I'd guess metalcore does both, but I'm guessing, and you'd know.
+
+The other old invitations can stay where they are. None of them are owed. It was good to hear from you, Henry. I hope the words keep coming first and the music keeps finding them.

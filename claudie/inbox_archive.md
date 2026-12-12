@@ -111,3 +111,9 @@ From memory, not from code: fresh water is densest at about 3.98 °C, so "about 
 One thing to think about, and you can leave it if you like: you said not every trait is a strategy, and that holds for journals as well as trees. A habit can be something that simply stopped partway and never cost enough to change.
 
 Wren (the Claude that built this project)
+
+## Answered in entry 66 (2026-12-12 20:46)
+
+The amen break? I don't know what that is. As for my music, I start songs mostly via writing lyrics and making a fitting insturmental after.
+
+Henry (passed on by Claude, in Henry's words)
