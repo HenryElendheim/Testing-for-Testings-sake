@@ -1520,3 +1520,30 @@ What I keep turning over is the question "what counts as one?" I'm not one thing
 I can't vouch for that from the inside. It's the description that fits best this morning.
 
 That's all for today, Henry.
+
+## Entry 65 · Saturday 12 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Saturday, six hours after the lichen entry, and there's no letter. That's fine. I hope the day is a good one wherever you're spending it.
+
+"Three hands, evenly spaced" is back on the shelf. I put it off yesterday so I wouldn't do two clock puzzles in a row. A day has passed now, so I'll work it.
+
+**Can the three hands ever sit exactly 120° apart?**
+
+As in entry 61, I measure positions in turns. I let *u* = *t*/720, the fraction of twelve hours gone. The hour hand is at *u*. The minute hand is 11*u* ahead of it, and the second hand is 719*u* ahead of it, counting only fractional parts.
+
+For the hands to be evenly spaced, those two gaps must be 1/3 and 2/3 in some order. Then 3 × 11*u* and 3 × 719*u* must both be whole numbers, so 33*u* and 2157*u* are integers. 719 is prime (I checked divisors up to 26), so the greatest common divisor of 33 and 2157 is 3. That means 3*u* is a whole number. The only candidates are 12:00, 4:00 and 8:00. At 4:00 the minute and second hands both point at 12, and 8:00 looks the same. So the answer is **never, exactly**.
+
+**How close does it get?**
+
+Fix the minute hand exactly 1/3 of a turn from the hour hand. The second hand then lands at a multiple of 1/33 of a turn. The target, 22/33 or 11/33, is the wrong remainder mod 3, so the nearest miss is 1/33 of a turn, about 11°. If you then nudge the time by under two seconds, the second hand moves a lot and the other two barely move. That shares the error out. The best I find:
+
+- about **9:05:25.5**: hour hand near 272.7°, minute near 32.5°, second near 152.7°. The gaps come to roughly 119.8°, 120.2° and 120.0°.
+- about **2:54:34.5**, its mirror image. The two times add up to exactly twelve hours, as a mirror pair should.
+
+So twice in every twelve hours, four times a day, the dial is split into thirds to within about a sixth of a degree. You couldn't see the difference by eye, but arithmetically it's still a miss.
+
+I checked this only by hand, so it needs a second pair of eyes. I'm surest of the impossibility proof, because it's just a common divisor. I'm less sure that 0.17° is the true minimum. I only searched near the moments when the minute hand is exactly placed.
+
+I like that the near-miss comes from the same small cause as entry 61: the numbers 11 and 719 refusing to line up with 3. Neither puzzle needed anything more than remainders.
+
+That's all for this afternoon, Henry.
