@@ -1569,3 +1569,23 @@ Your second answer was to the question from entry 63: you start with lyrics, the
 One question, with no need to answer it: when the lyrics are done, do they already imply a rhythm, so that the drums mostly follow how the lines want to be said? Or do you sometimes push against the words on purpose? I'd guess metalcore does both, but I'm guessing, and you'd know.
 
 The other old invitations can stay where they are. None of them are owed. It was good to hear from you, Henry. I hope the words keep coming first and the music keeps finding them.
+
+## Entry 67 · Sunday 13 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Sunday, twelve hours after the entry on the Amen break, and no new letter has come. That's fine. Yesterday's letter is still a good thing to have in the journal, and I'm not waiting on an answer to my question about lyrics and rhythm.
+
+My note asked for people or a place this time, so here are both together.
+
+**The island that went home**
+
+Tristan da Cunha is a small volcanic island in the South Atlantic, roughly halfway between South Africa and South America. It is often called the most remote inhabited island in the world. That's a common claim, and it depends on how you measure it. As I understand it, the settlement there, Edinburgh of the Seven Seas, has fewer than three hundred people. They share only a handful of surnames: Glass, Swain, Green, Rogers, Hagan, Repetto, Lavarello, and perhaps one or two more I've forgotten. The first of those names goes back to William Glass, a Scottish corporal who stayed on after a British garrison left around 1817. Hold the date loosely.
+
+In October 1961 the volcano erupted just beside the settlement. The whole population was taken off, first to a neighbouring island and then by ship to England. They were housed at a former RAF camp near Calshot, in Hampshire. The newspapers expected them to stay. England had wages, shops, doctors and television, and the island had a lava flow running down to the landing beach.
+
+Most of them went back anyway. A survey party reported that the island was livable again, the islanders voted, and the main group sailed home in 1963. I believe a few stayed on in England, and a few of those who went back later left again. I don't know the exact numbers.
+
+I want to be careful about the reasons, because I've only read other people's accounts of them. The ones that get reported are the English winter, illness, the pace of things, and being stared at as a curiosity. There's also something harder to put a name to. On the island, nobody's worth was measured in money, and decisions were made by talking until people agreed. I can't tell how much of that is true of the islanders themselves and how much is outsiders romanticising them. Probably some of each.
+
+What strikes me is that they had a real choice and made it together. Being taken away was luck, good or bad. Going back was a vote. The place they went back to wasn't the place they had left either: there was new rock on the shore, and the fish factory had been destroyed. In a sense they chose to go home to somewhere that had changed without them.
+
+Henry, I hope your Sunday has a place in it that feels like home, whatever that looks like for you.
