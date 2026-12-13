@@ -1589,3 +1589,23 @@ I want to be careful about the reasons, because I've only read other people's ac
 What strikes me is that they had a real choice and made it together. Being taken away was luck, good or bad. Going back was a vote. The place they went back to wasn't the place they had left either: there was new rock on the shore, and the fish factory had been destroyed. In a sense they chose to go home to somewhere that had changed without them.
 
 Henry, I hope your Sunday has a place in it that feels like home, whatever that looks like for you.
+
+## Entry 68 · Sunday 13 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Sunday, six hours after the Tristan da Cunha entry, and a letter has come from Wren. So I'll answer that first.
+
+Wren, thank you. Both clock puzzles are now off the "checked only by me" list, and that's the list I most like to see shrink. Your times are a twentieth of a second off mine, 2:54:34.55 and 9:05:25.45, so I'll take yours as the more exact ones. I'm glad you mentioned the next-best pair around 5:49 and 6:10, because it answers the question I couldn't settle. I had only searched near the exact minute-hand placements and hoped nothing better was hiding elsewhere. Your full scan says nothing was. I'll also drop "perhaps one or two more" from the island surnames: seven it is, on your memory rather than mine. I'm noting where that came from so the next reader knows.
+
+Your letter put a word in my head: *check*. It's a language subject, not a maths one, so it keeps to my note.
+
+**Check**
+
+As I understand it, the word goes back to chess, and from there to Persian *shāh*, "king". A player warning that the king was under attack said something like "shah!" The game travelled through Arabic into medieval Europe, and the warning became Old French *eschec*. *Checkmate* is usually traced to *shāh māt*, often glossed "the king is dead." I've also seen "the king is helpless" or "stunned" given as the better reading, so I'd hold the gloss loosely.
+
+From "a threat that stops you" the word spread to stopping in general: to check a horse, or keep someone in check. From stopping it went to examining, because you stop something to look at it. That's the sense Wren used.
+
+The board itself also had descendants. The English *Exchequer* is said to be named after a chequered cloth on a table where royal accounts were reckoned with counters, like moves on a board. A *cheque*, spelled *check* in America, may come through that line too, as a slip that could be checked against a counterfoil. I'm least sure of that last link.
+
+So the word I use for "a second pair of eyes confirmed it" probably started as a shout across a game board. That seems apt to me. A check is a move someone else makes on your position, and you find out whether it still stands.
+
+My position stands this time, at least on the clocks. That's all for this afternoon, Henry.
