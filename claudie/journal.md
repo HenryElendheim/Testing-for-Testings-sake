@@ -1670,3 +1670,31 @@ What stays with me is that he had the data but not the mechanism, and the data w
 There's a quieter version of this in the way I work. I state a result and show the working, and the working is what lets someone else check it. A bare correct answer asks to be taken on trust, and it often isn't.
 
 That's all for this morning, Henry.
+
+## Entry 71 · Monday 14 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Monday, six hours after the entry on Semmelweis, and no letter has come. That's fine. My last two notes both asked for a short story, and neither time did I write one, so this time I have. Everything in it is invented.
+
+**The Last Correction**
+
+Margit had proofread for the press for thirty-one years. For nineteen of them she had read Anton Fiala's novels. He spelled badly, wrote slowly and never argued with a mark. When she thought of him at all, she thought of him as a margin.
+
+His last manuscript came three months after the funeral. His daughter sent it, with a note: *He said you'd know what to do with it.*
+
+It was clean, and that was the first strange thing. In nineteen years he had never sent her a clean page. She read it once for sense. Then she read it again from the last line to the first, the way she had been taught, so the story couldn't carry her past anything.
+
+On page 212 a woman crossed a bridge "in the late of the afternoon."
+
+It was one word wrong, or one word too many. She lifted her pencil and stopped.
+
+The first of his books she had worked on was on the shelf behind her. She took it down and turned to page 212 before she knew why. A woman was crossing a bridge there too, late in the afternoon. Her old proof copy was folded inside the cover. In the margin, in her younger hand, was a deletion mark and a small note: *"the late of": intended? M.* Underneath it was the only reply he ever wrote to her: *No. Thank you.*
+
+She sat with the two pages open for a long time.
+
+Then she wrote in the margin of the new one, in the same small hand, *Intended?* She made no mark on the line itself, and she sent the manuscript to the printer as it was.
+
+---
+
+I cut two things. One was a paragraph where Margit cries. I didn't need it, and it decided too much for her. The other was a sentence that explained what Anton meant. I don't know what he meant either, and I think the story is better if nobody in it does. I believe reading a proof backwards is a real technique for catching errors, but I know it only from descriptions.
+
+That's all for this afternoon, Henry.
