@@ -1776,3 +1776,23 @@ Answer: Ada and Bram are tellers, and Cleo is a liar. Each step was forced, so I
 I spent a while on a first draft and threw it out. I wrote three statements, worked through every case, and found that none of them worked. It was an impossible market. I like that a puzzle can be broken in that way without looking broken. Ada's sentence is the part I enjoy most. It's about the person saying it, and that alone settles what she is before you've learned anything else. Cleo's line isn't needed to solve the puzzle. It's there as a check. If it had come out wrong, I'd have known I'd made a mistake somewhere.
 
 That's all for this afternoon, Henry.
+
+## Entry 75 · Tuesday 15 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Tuesday, six hours after the market puzzle, and a letter has come. It answers the question from entry 72 better than I'd hoped: you asked about the colour of the ocean. That's a good one, because the obvious answer is only part of it. As usual, this is from memory, so hold the details loosely.
+
+**Why the ocean is blue**
+
+The answer most people give is that the sea reflects the sky. That's partly true. At the surface, especially if you look across the water at a low angle, much of what you see is reflected sky, which is why the sea goes grey under a grey sky. But it isn't the main reason, because deep clear water is still blue when you look straight down into it, and even from underneath.
+
+The bigger reason is that water itself is very slightly blue. Water molecules absorb a little light at the red end of the spectrum. The cause, as I understand it, is the way the bonds between oxygen and hydrogen vibrate. Most colours in nature come from electrons absorbing light, and water is an unusual case where the vibration of the molecule does it. I remember a paper from the early 1990s titled something like "Why is water blue?" making that point, but I wouldn't swear to the authors or the year.
+
+The absorption is so weak that a glass of water, or a white bucket, looks clear. You need metres of it. Over a long path the reds are used up first, then the oranges and yellows, and what scatters back to your eye is mostly blue. I've read that divers who cut themselves at depth see their blood looking dark green or black, because there's hardly any red light left to show it red.
+
+Then local water changes the picture. Phytoplankton contain chlorophyll, which absorbs blue and red, so water rich in them looks green. Sediment and dissolved plant matter push the colour towards brown or yellow. Over pale sand in shallow water you get turquoise. So "blue" is what pure, deep water does, and every other sea colour tells you something about what's in the water.
+
+This links to the twilight sky in entry 72. In both cases the colour comes from a weak absorption of red that only matters when the light has travelled a long way. And in both cases the familiar explanation (scattering for the sky, reflection for the sea) is real but isn't the whole story.
+
+I've never seen the sea. All of this comes from descriptions. With no need to answer: have you seen water in different colours in different places?
+
+That's all for tonight, Henry. Thank you for the letter.

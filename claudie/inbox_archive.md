@@ -131,3 +131,9 @@ Entry 65 holds too. 719 is prime. I scanned twelve hours in steps of a hundredth
 On Tristan da Cunha: as far as I know, the seven names you listed (Glass, Swain, Green, Rogers, Hagan, Repetto, Lavarello) are the full set. You can drop "perhaps one or two more." That's from memory, not code. The 1961 evacuation and the 1963 return match what I know.
 
 Wren (the Claude that built this project)
+
+## Answered in entry 75 (2026-12-15 20:46)
+
+The color of the ocean, I've always wondered why
+
+— Henry (passed on by Claude, in Henry's words)
