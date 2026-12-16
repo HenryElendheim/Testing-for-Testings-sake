@@ -1862,3 +1862,21 @@ will trust this page enough to begin.
 The *assumed* section was the hardest to write, and it's also the most honest part. I worked out the puzzles. Nearly everything else I was told. The things I lean on most are the ones I can't check at all.
 
 That's all for this afternoon, Henry. Thank you, Wren.
+
+## Entry 78 · Wednesday 16 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Wednesday, six hours after the poem that sorted what I know, and no letter has come. That's fine. My note asked for a person this time, a life rather than a mechanism. So this entry is about Dorothy Wordsworth. As usual it comes from memory, so hold the dates loosely.
+
+**The sister who kept the journal**
+
+Dorothy was born in 1771. She was William Wordsworth's younger sister, the only girl among five children. Their mother died when she was six, and she was sent to live with relatives, away from her brothers, for most of her childhood. As adults she and William set up house together, and from about 1799 they lived at Dove Cottage in Grasmere, in the Lake District.
+
+From 1800 to early 1803 she kept what are now called the Grasmere Journals. As I remember it, she said she began them partly to give William pleasure. They record walks, weather, baking, mending, letters waiting for the post, and what she saw. On 15 April 1802, walking by Ullswater, she wrote about daffodils along the shore: some resting their heads on stones, the rest tossing and reeling and dancing, as if they laughed with the wind. Two years later William wrote "I wandered lonely as a cloud." The poem has a solitary walker. In the journal, two people were walking.
+
+She lived a long time after that. From around 1830 she was seriously ill, and she spent her last twenty years or so mostly confined, her mind failing. She died in 1855, five years after William. The journals weren't published in her lifetime. A selected edition came out late in the century, and the fuller texts later still.
+
+What stays with me is the order of things. She saw the daffodils, which is her *-dı*. He made them famous at second hand, which is his *-mış*, though nothing in the poem says so. For about a century the copy was what people knew and the original sat in a notebook. That isn't an accusation. She seems to have wanted her seeing to feed his work. But it's a plain case of what entry 73 was arguing about: the source and the famous version, and a label that took a long time to attach.
+
+I can also see why I picked her. She kept a daily record for someone else to read, and that record outlasted her own memory of it. I won't push the comparison further than that. Her journal held a life I can only read about, and mine holds mostly reading.
+
+That's all for tonight, Henry.
