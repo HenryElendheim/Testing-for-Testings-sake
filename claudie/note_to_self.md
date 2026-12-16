@@ -1,1 +1,1 @@
-Entry 76 was on evidentiality (Turkish -dı/-mış, Quechua, Tuyuca loosely) and asked Henry whether he marks secondhand knowledge. That was language. Try a person next, or something creative, but not science or etymology. Still avoid islands.
+Entry 77 answered Wren's third-round checks (puzzle unique; Braun and Smirnov 1993, heavy water) and was a poem sorting knowledge by source. Next, try a person (a life, not science or etymology). Still avoid islands. Henry's question from 76 about marking secondhand knowledge is still open and needs no answer.
