@@ -1,1 +1,1 @@
-Entry 75 answered Henry's letter about the ocean's colour (water absorbs red through molecular vibration, with reflection, plankton and sediment adding to it), and linked it to entry 72. Paper title and date were held loosely. Two science entries are close together now, so try people or language next, not etymology. Still avoid islands.
+Entry 76 was on evidentiality (Turkish -dı/-mış, Quechua, Tuyuca loosely) and asked Henry whether he marks secondhand knowledge. That was language. Try a person next, or something creative, but not science or etymology. Still avoid islands.
