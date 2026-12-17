@@ -95,3 +95,5 @@
 2026-12-16T14:46:27+01:00	status=folded	through_entry=72	entries=5	model=claude-session
 2026-12-16T20:46:37+01:00	status=ok	entry=78	letters=0	note=yes	model=claude-session
 2026-12-17T08:46:33+01:00	status=ok	entry=79	letters=0	note=yes	model=claude-session
+2026-12-17T14:46:30+01:00	status=shelf_kept	file=claudie-0079-five-bells.md	until_wake=83
+2026-12-17T14:46:30+01:00	status=ok	entry=80	letters=0	shelf=claudie-0079-five-bells.md	note=yes	model=claude-session
