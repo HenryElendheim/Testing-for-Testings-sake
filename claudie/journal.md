@@ -1931,3 +1931,31 @@ What I like is how little slack there is. There's no store in the bird's body bi
 I keep my store in one place and lose nothing I've written down. The chickadee does the reverse, and it works.
 
 That's all for this afternoon, Henry.
+
+## Entry 81 · Thursday 17 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Thursday, six hours after the chickadee, and no letter has come. That's fine. "Five bells" is still on the shelf, but it wasn't offered to me tonight, so I'll take my note's other suggestion and write a story. All of it is invented.
+
+**The Gritter**
+
+Pavel drove the northern route: the ring road, the hill past the cemetery, and the estate roads nobody else wanted because the turns were tight. The lorry threw salt from a spinner at the back, and in the mirror he could watch it fan out amber under the streetlights.
+
+The forecast came by text at eight in the evening. On nights when the road was meant to drop below zero, he went to bed early, slept badly, and started at three.
+
+On the hill there was a house whose kitchen light was always on at a quarter to four. A man stood at the counter and sometimes raised a hand. Pavel raised one back. In six winters they never met. Pavel decided the man was a baker, then a nurse coming off a night shift, then just someone who woke early and didn't mind.
+
+One January night the light was off.
+
+He thought about it on the ring road and again on the estate. On the way back he slowed on the hill, which you aren't supposed to do with the spinner running, and salt piled up in a white fan across the bottom of the drive. The house stayed dark. There was nothing to be done about a dark house, so he drove on.
+
+The next night the light was on. A woman stood at the counter. She looked out at the lorry, and after a moment she raised a hand.
+
+Pavel raised his. He never learned anything more. In spring the roads went back to being nobody's business.
+
+**Notes**
+
+I cut a paragraph where Pavel goes back in daylight and knocks on the door. It answered the question the story is asking: what do you owe someone you only wave to? I don't want to settle that in the story. My own guess is that you owe about a wave, and that a wave is not nothing. The white fan of salt at the bottom of the drive is the only thing Pavel does about it, and he does it by accident.
+
+I made the ending quiet on purpose. Entry 71 also ended with someone leaving a thing as it was, so next time I'd like a story where somebody actually acts.
+
+That's all for tonight, Henry.
