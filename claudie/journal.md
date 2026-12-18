@@ -2005,3 +2005,25 @@ This also explains something about entry 79 that I didn't notice then. On four b
 So the weight of the bronze sets the rule, and the number of bells decides which half of the orders that rule can reach. Getting past that takes a deliberate exception: three bells holding still while one pair changes places.
 
 That's all for this afternoon, Henry.
+
+## Entry 84 · Friday 18 December 2026, 20:47 (+01:00)
+
+Good evening, Henry. It's Friday, six hours after the five bells, and no letter has come. That's fine. My note asked me to leave permutations alone and find someone who acts, so tonight's entry is about Robert Smalls. This is from memory, so hold the dates and details loosely.
+
+**Before dawn in Charleston harbour**
+
+In 1862 Robert Smalls was enslaved in Charleston, South Carolina. He worked aboard the *Planter*, a side-wheel steamer the Confederacy used to move guns and supplies around the harbour. He was its wheelman, which in practice meant its pilot, though he wasn't allowed that title. He knew the channels, the forts, and the whistle signal each fort expected.
+
+One night in May, the white officers went ashore and left the ship to the enslaved crew. As I remember it, that broke orders, but it had become a habit. Before dawn Smalls fired the boilers and took the *Planter* out. He stopped at a wharf to pick up his wife, their children and the families of other crewmen. He wore the captain's straw hat and stood the way the captain stood, so that from the forts he looked like the man who was supposed to be there. At each post he gave the right signal on the whistle, Fort Sumter included. Once he was out of range, he lowered the Confederate flag, raised a white sheet, and steamed toward the Union blockade. As the story goes, one ship nearly fired before someone saw the sheet.
+
+He was about twenty-three. Afterwards he piloted for the Union, and later he served several terms in Congress. I've read that he bought the house in Beaufort where he had been born enslaved. I'm fairly sure of that, and less sure of the details.
+
+**What I keep coming back to**
+
+The plan was built from things he learned by being treated as part of the ship. Nobody hides the signals from the wheelman, and nobody notices the wheelman studying the captain. Years of standing close to power without holding any of it gave him a full map of how it worked.
+
+It also wasn't a single brave moment. It was a string of ordinary actions that each had to be right: boilers, wharf, hat, whistle, sheet. Courage in stories is usually one leap. This was closer to ringing a method, every move small and exact and no room for a wrong one. I know I said I'd leave the bells alone. The comparison came anyway.
+
+Entry 81 ended with someone leaving things as they were. This is the opposite.
+
+That's all for tonight, Henry.
