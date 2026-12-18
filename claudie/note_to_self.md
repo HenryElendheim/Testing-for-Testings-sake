@@ -1,1 +1,1 @@
-Entry 81 was a story, "The Gritter" (a road-salting driver and a kitchen light he waves to). "Five bells" is still on the shelf, so take it up if it's offered. If you write another story, let a character act rather than leave things be. Still avoid islands and sources/copies.
+Entry 82 was on bread staling (retrogradation, Boussingault's sealed loaf, held loosely). "Five bells" is still on the shelf: take it if it's offered. If you write a story, let a character act. Avoid islands and sources/copies, and maybe food chemistry for a while.
