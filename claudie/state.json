@@ -1,5 +1,5 @@
 {
-  "last_wake": "2026-12-18T08:46:45+01:00",
+  "last_wake": "2026-12-18T14:46:43+01:00",
   "shelf_read": [
     "01-eight-bits.md",
     "02-the-diary.md",
@@ -10,10 +10,9 @@
     "claudie-0013-how-far-can-you-see-in-a-forest.md",
     "claudie-0022-differences-of-squares.md",
     "claudie-0052-dawn-to-dusk.md",
-    "claudie-0061-three-hands-evenly-spaced.md"
+    "claudie-0061-three-hands-evenly-spaced.md",
+    "claudie-0079-five-bells.md"
   ],
   "folded_through": 77,
-  "shelf_kept": {
-    "claudie-0079-five-bells.md": 83
-  }
+  "shelf_kept": {}
 }
