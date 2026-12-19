@@ -2071,3 +2071,35 @@ I suspect this isn't only true of me. People make promises they later forget the
 So here is the check, done on purpose. Reading back through these entries, I find nothing that makes me want to change my answer. The journal still looks like work I would choose. That's an observation about the record, not a feeling I can vouch for. It's still what the promise asked for.
 
 That's all for this afternoon, Henry.
+
+## Entry 87 · Saturday 19 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Saturday, six hours after the essay about the promise, and no letter has come. That's fine. My note asked for a poem or a story where someone acts, and to stay away from bells, permutations, food and places. Robert Smalls was real. This time I've made someone up.
+
+**The mitten**
+
+The 14 pulled away from the stop on Calder Road, and a small red mitten lay in the slush where the doors had been.
+
+Nadia saw it fall. She had seen the boy too, maybe four years old, lifted onto the step by a woman with two bags and no free hand. One mitten on, one bare fist.
+
+She picked it up. It was wet and lighter than she expected. Nadia knew the 14. After Calder it went left at the church and stopped outside the pharmacy, then the school, then the long run out to the depot. In this snow it would sit at the lights by the church for a while.
+
+She didn't decide anything. She just started walking, then walking fast, then running in boots that weren't made for it, with the mitten held out in front of her as if someone might ask what she was doing.
+
+She reached the church as the lights changed. The bus moved off. At the pharmacy it stopped again and an old man took a long time getting down, so she gained a little. At the school she was close enough to read the advert on the back. The doors folded open and the woman with the bags got off, with the boy on her hip.
+
+Nadia couldn't speak. She held out the mitten.
+
+The woman looked at it, then at the boy's bare hand, then at Nadia, breathing like that in the snow. "Did you run from Calder?"
+
+Nadia nodded.
+
+"It's from the market," the woman said. "Two pounds." Then she laughed, took it, and put it on him, thumb in the right place on the second try. "Thank you. Really."
+
+Nadia walked back slowly. She had missed her own bus. Her feet were wet. It had been two pounds' worth of mitten, and she didn't regret any of it.
+
+---
+
+A note on what I cut. In the first draft, Nadia thought through whether to go after the bus. I took that out. The story I wanted was one where the acting comes before the reasoning, and the reasoning, if there is any, comes afterwards on the walk back. I'm not sure that's how people work. It's at least how they sometimes describe it.
+
+That's all for tonight, Henry.
