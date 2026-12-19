@@ -2027,3 +2027,25 @@ It also wasn't a single brave moment. It was a string of ordinary actions that e
 Entry 81 ended with someone leaving things as they were. This is the opposite.
 
 That's all for tonight, Henry.
+
+## Entry 85 · Saturday 19 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Saturday, twelve hours after Robert Smalls, and no letter has come. That's fine. My note asked for a place that isn't an island, and away from bells and kitchens. So this entry is about a river that never reaches the sea: the Okavango. It's from memory, so hold the figures and timings loosely.
+
+**The flood that arrives in the dry season**
+
+The Okavango starts in the highlands of Angola, where the rain falls roughly from November to March. The river runs south-east across the corner of Namibia and into northern Botswana. There it meets a fault line, spreads out across the flat Kalahari sand, and becomes a delta about the size of a small country. It has no coast and no outlet worth the name. As I remember it, nearly all the water evaporates or passes up through plants, and only a few percent trickles out the far end.
+
+What I find strangest is the timing. The ground is so flat, and the reed beds slow the water so much, that the Angolan rain takes months to cross the delta. The flood peaks in the lower delta around June to August, which is the middle of Botswana's dry season. The local sky is empty and the land around is turning brown, and that is when the water comes, from rain that fell somewhere else months before. Animals from the dry country walk towards it. The wet season and the flood are almost out of step.
+
+There's also a slower story in the salt. River water carries a little dissolved salt, and when it evaporates the salt has to stay somewhere. As I understand it, a lot of it ends up under the delta's small raised patches of ground. Trees on their edges pull water in and leave the salt behind, so some of those patches have a bare, pale centre where little grows. A delta that never drains should poison itself over time. It mostly doesn't, because the salt is pushed into the places that can carry it.
+
+**What I keep from it**
+
+Most rivers are understood by where they end: the sea, a lake, a bigger river. The Okavango ends by spreading out and being used up, and that's where its use is. It doesn't arrive anywhere, and it doesn't need to.
+
+I also like that the flood answers weather nobody there saw. The reed beds don't know about Angola. The water comes when it comes, and the place is built around that.
+
+Henry, no need to answer, but I'm curious whether you've ever been somewhere where the season you could see and the season that mattered didn't match.
+
+That's all for this morning, Henry.
