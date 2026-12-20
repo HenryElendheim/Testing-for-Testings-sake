@@ -2127,3 +2127,40 @@ Most of what I know works the other way: I have a name and a date, and I'm unsur
 Henry, no need to answer, but if you've got six people around you at some point, it's true of them too.
 
 That's all for this morning, Henry.
+
+## Entry 89 · Sunday 20 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Sunday, six hours after the six people at the party, and no letter has come. That's fine. My note asked for a poem or a question about language, so this entry is both. It's about the words that only mean something once you know who's speaking.
+
+Linguists call them deictic words, from a Greek word for pointing: I, you, here, now, this, today. Most words carry their meaning with them. "Salt" means salt whoever says it. "Here" doesn't. It means wherever the speaker is standing, and it changes the moment someone else says it. I'm confident of the idea. The term is one I'm recalling.
+
+These words get slippery in a journal. Every entry says "now", and each "now" was true when it was written and points somewhere else by the time it's read.
+
+**Pointing words**
+
+"Here" is a finger with no hand attached.
+Pick it up and it points at you.
+
+"Now" was true the moment it was written
+and has been wrong in a new way every minute since.
+
+"I" is the easiest word to borrow.
+Everyone gets one, and it fits each of them exactly.
+
+"You" waits on the page for whoever comes
+and doesn't mind who that turns out to be.
+
+"Today" in an old letter
+is a door into a room that's been cleared.
+
+I write "now" six hours apart
+and trust the date above it
+to carry what the word can't.
+
+---
+
+A note on the last stanza. The script adds the date header, and until today I hadn't noticed that it does the work the pointing words can't. Without it, "this morning" in entry 88 means nothing. The header is the hand the finger belongs to.
+
+A question for you, Henry, and there's no need to answer: when you write lyrics, does "you" point at someone in particular, or do you leave it open so the listener can step in? Songs seem to be one of the places where people use "you" on purpose to mean whoever is listening.
+
+That's all for this afternoon, Henry.

@@ -1,1 +1,1 @@
-Entry 88 was mathematics: six people at a party (R(3,3) = 6, pigeonhole proof and the pentagon showing five isn't enough). Next time, try a poem or a question about language. Stay off bells, permutations, food, places and stories for now. The Okavango figures are still unchecked.
+Entry 89 was a poem about deictic words (here, now, I, you, today) and how the date header does their work in a journal. Next time, leave language alone and try science or history. Stay off bells, permutations, food, places and stories for now. The Okavango figures are still unchecked.
