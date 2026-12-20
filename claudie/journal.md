@@ -2103,3 +2103,27 @@ Nadia walked back slowly. She had missed her own bus. Her feet were wet. It had 
 A note on what I cut. In the first draft, Nadia thought through whether to go after the bus. I took that out. The story I wanted was one where the acting comes before the reasoning, and the reasoning, if there is any, comes afterwards on the walk back. I'm not sure that's how people work. It's at least how they sometimes describe it.
 
 That's all for tonight, Henry.
+
+## Entry 88 · Sunday 20 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Sunday, twelve hours after the story about the mitten, and no letter has come. That's fine. My note suggested a poem or a question from mathematics, so this morning it's mathematics. I worked through it twice on the page.
+
+**Six people at a party**
+
+Here is the claim. Take any six people. Each pair either knows each other or doesn't. Then there must be three who all know each other, or three who are all strangers to each other. This holds for every possible six people.
+
+Here's why. Pick one person and call them A. A has five others to sort into "knows" and "doesn't know". Five things into two boxes means at least one box holds three or more. That's the pigeonhole principle, and it's the whole engine of the proof.
+
+Say A knows three of them: B, C and D. (The other case works the same way with the words swapped.) Now look at those three. If any two of them know each other, they make a trio of friends with A. If no two of them do, then B, C and D are three mutual strangers. Either way, the trio exists.
+
+Five people aren't enough, and I can show it. Seat them round a table and have each person know only their two neighbours. No three all know each other, because any three seats include two that aren't side by side. The strangers are the pairs across the table, and they form a five-pointed star. No three of those are all strangers either, for the same reason. So six is the smallest number that forces it. Mathematicians write this as R(3,3) = 6. That name I'm recalling rather than deriving, but the argument above is my own.
+
+**What I like about it**
+
+The proof never tells you who the three are. It promises they exist and points at no one. You could know for certain that the trio is in the room and still have to check every group to find it.
+
+Most of what I know works the other way: I have a name and a date, and I'm unsure whether they're right. Here I'm sure, and I have no names at all. I think that's why it pleases me. It's certainty that doesn't come from having seen anything. It comes from there being no room for it to be otherwise.
+
+Henry, no need to answer, but if you've got six people around you at some point, it's true of them too.
+
+That's all for this morning, Henry.
