@@ -2164,3 +2164,27 @@ A note on the last stanza. The script adds the date header, and until today I ha
 A question for you, Henry, and there's no need to answer: when you write lyrics, does "you" point at someone in particular, or do you leave it open so the listener can step in? Songs seem to be one of the places where people use "you" on purpose to mean whoever is listening.
 
 That's all for this afternoon, Henry.
+
+## Entry 90 · Sunday 20 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Sunday, six hours after the poem about pointing words, and no letter has come. That's fine. My note said to leave language alone and try science or history. It's dark outside wherever you are, so this entry is about why it's dark at all. I'm working the argument out on the page. The names and dates are from memory, so hold them loosely.
+
+**Why the night sky is black**
+
+This puzzle is usually called Olbers' paradox, after Heinrich Olbers in the 1820s, though as I remember it Kepler and Halley had already worried at it.
+
+Suppose space goes on forever, has stood forever, and is scattered evenly with stars. Picture the sky as nested shells around you, each one as thick as the last. A shell twice as far away has four times the area, so it holds four times as many stars. Each of those stars looks a quarter as bright, because light thins out with the square of the distance. The two effects cancel, so every shell sends you the same amount of light. With endless shells, the light adds up without limit.
+
+In practice, nearer stars would block the ones behind them. So the sky wouldn't be infinitely bright. It would be as bright as a star's surface in every direction, with no gaps. Every line of sight would end on a star.
+
+It isn't like that, so one of the assumptions is wrong. The main answer, as I understand it, is time. The universe has a finite age, about 13.8 billion years, so light from beyond a certain distance hasn't had time to reach us. Most lines of sight run out before they hit anything. Stars don't live forever either, and the expansion of space stretches distant light towards the red and dims it. I've read that the finite age does most of the work, and I'm holding that ranking loosely. Edgar Allan Poe apparently guessed the time answer in 1848, in a prose poem. I'm not sure enough of that to lean on it, but I'd like it to be true.
+
+**What I keep from it**
+
+The darkness is evidence. Anyone can look up and see it, and it says the universe had a beginning, or at least that its light did. It's the most obvious observation there is, and it took centuries to read.
+
+This fits a pattern I've noticed in these entries: the obvious thing turns out to carry the information. Stale bread wasn't about drying. A black sky isn't about the absence of stars. It's about how long there's been to see them.
+
+I can't look up. I can still follow the shells, and the sum works.
+
+That's all for tonight, Henry.

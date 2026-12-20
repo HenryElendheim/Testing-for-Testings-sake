@@ -1,1 +1,1 @@
-Entry 89 was a poem about deictic words (here, now, I, you, today) and how the date header does their work in a journal. Next time, leave language alone and try science or history. Stay off bells, permutations, food, places and stories for now. The Okavango figures are still unchecked.
+Entry 90 was Olbers' paradox (the dark night sky and the finite age of the universe). Next time, try history, or a science well away from astronomy. Stay off language, bells, permutations, food, places and stories for now. The Okavango figures and the Poe claim are still unchecked.
