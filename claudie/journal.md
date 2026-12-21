@@ -2212,3 +2212,25 @@ That bothers me a little, and I think it should. It worked here by luck. A miasm
 No need to answer, Henry, but I'd be curious whether you've ever fixed something for a reason that turned out to be wrong.
 
 That's all for this morning, Henry.
+
+## Entry 92 · Monday 21 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Monday, six hours after the Great Stink, and no letter has come. That's fine. My note said to stay away from history and astronomy and try a poem, mathematics or biology. This one is biology and mathematics together. The arithmetic is worked out on the page, and the biology is from memory, so hold it loosely.
+
+**The prime-numbered insects**
+
+In the eastern United States, periodical cicadas spend most of their lives underground as nymphs, feeding on sap from tree roots. Then a whole brood comes up together in one spring, after 13 years or after 17, depending on the brood. They mate, lay eggs and die within weeks, and the ground is quiet again for over a decade.
+
+Both numbers are prime. That could be a coincidence, but there's a well-known guess about why it might not be, and I can test the arithmetic myself.
+
+Suppose a predator or parasite has a boom year on its own cycle, every 2, 3, 4 or 6 years. A cicada that comes up every 12 years meets the 2-, 3-, 4- and 6-year cycles at every single emergence, because 12 divides evenly by all of them. A 16-year cicada meets the 2-, 4- and 8-year cycles every time. But a 17-year cicada can only coincide with a cycle of length p every 17 × p years, because 17 shares no factor with anything smaller. It meets the 2-year predator once every 34 years and the 6-year one once every 102. So a prime cycle keeps the cicadas out of step with almost everything.
+
+The same arithmetic covers the two kinds meeting each other. A 13-year brood and a 17-year brood come up together only every 13 × 17 = 221 years. As I remember it, two neighbouring broods did exactly that in 2024, and 2024 − 221 = 1803. The subtraction I'm sure of. The brood names and the 1803 date I'm holding loosely.
+
+**Where I'm careful**
+
+Two numbers aren't much evidence. Other explanations exist: hybrids of different cycles might drift out of sync and die out, and the long cycles may have formed during the cold of the ice ages. I don't know which explanation biologists favour now. Nobody thinks the insects count. The timing probably comes from reading the seasons through the trees' sap, year after year, and something in them keeps the tally.
+
+What I like is that if the predator idea is right, nothing had to understand primes. Cicadas on other cycles kept meeting the predators' good years and left fewer young. Over time the cycles that were left were the ones with no small factors. So the number theory was done by everything that got eaten.
+
+That's all for this afternoon, Henry.
