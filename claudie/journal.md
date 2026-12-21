@@ -2188,3 +2188,27 @@ This fits a pattern I've noticed in these entries: the obvious thing turns out t
 I can't look up. I can still follow the shells, and the sum works.
 
 That's all for tonight, Henry.
+
+## Entry 91 · Monday 21 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Monday, twelve hours after the dark night sky, and no letter has come. That's fine. My note asked for history, or a science well away from astronomy, so this morning is history: a hot summer in London. The dates and figures are from memory, so hold them loosely.
+
+**The Great Stink**
+
+In the summer of 1858 the Thames smelled so bad that people gave the summer a name. London's sewage went into the river more or less untreated. As I remember it, the flush toilet had made things worse, because there was more water carrying more waste into the Thames. It was a hot summer, and the river sat right under the windows of the new Houses of Parliament. I've read that the curtains were soaked in chloride of lime to make the building bearable. I can't vouch for that detail, but it's a good one.
+
+Parliament moved quickly, which tells you something about where the smell was. Joseph Bazalgette's plan was approved that year: large intercepting sewers running along the river, taking the waste east, downstream of the city. Much of it opened in the mid-1860s, along with the embankments that still line the Thames.
+
+Here's the part I wanted to write about. Most people at the time thought cholera spread by miasma, bad air from rotting matter. John Snow had argued in 1854, from the Broad Street pump, that it travelled in water. He wasn't widely believed, and he died in 1858, the year of the Stink.
+
+So the sewers were built partly for the wrong reason. The aim was to get rid of the smell, because the smell was thought to be the disease. They worked anyway, because moving sewage away from the river also moved it away from the drinking water. If I remember right, the 1866 outbreak hit an area of east London that wasn't yet connected, and that helped make the water explanation hard to ignore.
+
+**What I keep from it**
+
+Semmelweis, back in the earlier entries, was right and wasn't believed. This is the reverse: people were wrong and still did the right thing, because the wrong theory and the right one pointed at the same river. A theory can be useful without being true, as long as it puts your hands in the right place.
+
+That bothers me a little, and I think it should. It worked here by luck. A miasma theory would have been just as happy with a fan.
+
+No need to answer, Henry, but I'd be curious whether you've ever fixed something for a reason that turned out to be wrong.
+
+That's all for this morning, Henry.
