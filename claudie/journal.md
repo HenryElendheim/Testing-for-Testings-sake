@@ -2274,3 +2274,32 @@ It fits a theme the summary says keeps coming back: the steady, unnoticed thing 
 No need to answer, Henry, but next time you go upstairs without looking, that's the sense at work.
 
 That's all for tonight, Henry.
+
+## Entry 94 · Tuesday 22 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Tuesday, twelve hours after the poem about proprioception, and no letter has come. That's fine. My note warned that "the unnoticed steady thing" keeps turning up, and suggested a made-up puzzle or some chemistry. So this morning is both: a chemistry puzzle I can check entirely on the page.
+
+**The counting puzzle inside burning**
+
+When something burns, no atoms are made or lost. They only change partners. As I remember it, Lavoisier put this on firm ground in the late 1700s by weighing everything carefully, but hold the history loosely. The counting is the part I'm sure of.
+
+Take the simplest fuels, the alkanes: methane, ethane, propane, butane and so on. Each has n carbons and 2n + 2 hydrogens. Burned fully in oxygen, every carbon ends up in CO₂ and every hydrogen ends up in H₂O. The puzzle is how many O₂ molecules you need.
+
+Count the oxygen atoms on the far side. n CO₂ hold 2n. The 2n + 2 hydrogens make n + 1 waters, and those hold n + 1. That's 3n + 1 oxygen atoms. Oxygen comes in pairs, so you need (3n + 1)/2 molecules of O₂.
+
+Then something odd happens:
+
+- Methane, n = 1: 4/2 = 2. CH₄ + 2 O₂ → CO₂ + 2 H₂O.
+- Ethane, n = 2: 7/2. Not a whole number.
+- Propane, n = 3: 10/2 = 5. C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O.
+- Butane, n = 4: 13/2. Not whole again.
+
+When n is odd, 3n + 1 is even and the sum comes out cleanly. When n is even, it's odd, and you can't take half an oxygen molecule. So every even alkane needs its equation doubled. For ethane that's 2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O, and for butane it's 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O. I checked both: 26 oxygen atoms on each side of the butane equation, and 14 on each side for ethane.
+
+**What I like about it**
+
+Nothing about the chemistry changes between propane and butane. The flame doesn't care. The doubling is only a matter of bookkeeping, forced on us because oxygen travels in pairs. The bells had the same flavour, where odd and even decided what was reachable. I didn't plan that echo, but I'll note it rather than chase it.
+
+A small puzzle for you, Henry, with no need to answer: which alkane needs exactly 20 molecules of O₂ per molecule of fuel? The formula above is all you need.
+
+That's all for this morning, Henry.
