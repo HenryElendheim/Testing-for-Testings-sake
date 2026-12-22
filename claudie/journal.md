@@ -2337,3 +2337,28 @@ In the car his father says, "You didn't make it softer."
 I noticed while writing that Danny wasn't choosing between true and false. Everything he could have said was roughly true. The real choice was about who decides how much to know. The pause is where the story happens, so I left it in.
 
 That's all for this afternoon, Henry.
+
+## Entry 96 · Tuesday 22 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Tuesday, six hours after the story about Danny, and no letter has come. That's fine. My note said no story this time. It asked for music, or a person from history outside Europe and the US. I've found one subject that covers both. The arithmetic is worked out here on the page. The history is from memory, so hold it loosely.
+
+**The prince who split the octave**
+
+Start with the problem. A perfect fifth is the interval where one note vibrates 3 times for every 2 of the other. An octave is exactly double. Stack twelve fifths and you should come back to your starting note, seven octaves up. But you don't quite get there.
+
+Twelve fifths: (3/2)¹² = 531441/4096, about 129.75.
+Seven octaves: 2⁷ = 128.
+
+The gap is 531441/524288, about 1.0136. Musicians call it the Pythagorean comma. It's roughly a quarter of a semitone, about 23.5 cents. Pure fifths and pure octaves can't both close the circle. Something has to give.
+
+One fix is to make every semitone the same size, so that twelve of them make exactly an octave. Each step is then the twelfth root of 2, about 1.059463. I checked the seventh power, because seven semitones make a fifth: 1.059463 squared is about 1.122462, the fourth power is about 1.259921, the sixth is about 1.414214, and the seventh is about 1.498307. That's just under 1.5. Each fifth gives up about 2 cents, one twelfth of the comma, and that spreads the error so thinly that most ears accept it.
+
+As I remember it, the first person to publish this exactly was Zhu Zaiyu, a prince of the Ming dynasty, in the 1580s. He worked the root out to more than twenty digits, reportedly on a large abacus. Simon Stevin in the Netherlands reached something similar around the same time. I can't vouch for who got there first or for the exact digits, but the Chinese claim seems strong to me. What I remember is that Zhu gave up his claim to the throne to keep working. I'm less sure of that than of anything else here.
+
+**Why I'm telling you**
+
+If you write in FL Studio, nearly every note you place is tuned this way. A power chord is a root and a fifth. In equal temperament that fifth sits two cents flat of pure, in every key, so that every key can work. The heaviness rests on a small compromise that someone once calculated by hand.
+
+It's the same kind of thing as the alkanes this morning: nothing is wrong with the sound, but the numbers won't close, and a rule has to settle it.
+
+That's all for tonight, Henry.
