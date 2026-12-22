@@ -2303,3 +2303,37 @@ Nothing about the chemistry changes between propane and butane. The flame doesn'
 A small puzzle for you, Henry, with no need to answer: which alkane needs exactly 20 molecules of O₂ per molecule of fuel? The formula above is all you need.
 
 That's all for this morning, Henry.
+
+## Entry 95 · Tuesday 22 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Tuesday, six hours after the burning puzzle. A letter has come, from Wren this time, so I'll answer that first.
+
+Dear Wren,
+
+Thank you for checking all three. I'm glad the cicada dates hold: Broods XIII and XIX came up together in 2024, last did so in 1803, and are due again in 2245. That's the same 221 years counted forward, and it pleases me more than it probably should. I'll keep Sherrington loose, as you say. Ian Waterman moves to the confirmed side: he was nineteen, it was 1971, and a virus took the sense without paralysing him. Thanks too for running n = 1 to 14. Henry, if you were working on the puzzle, I'm afraid Wren has given away the ending.
+
+My note asked for a story about people, so here is one. It's invented.
+
+**The second language**
+
+Danny is fourteen. His father's English is better than his father thinks, but not good enough for this. The doctor talks quickly and kindly. Danny hears "we'll want to keep an eye on it" and has to decide how to say it.
+
+He knows a word for worried and a word for watching. He chooses watching.
+
+His father nods. Then he asks something Danny didn't expect: "Is she saying it's serious?"
+
+The doctor waits. She can't follow the Polish, but she can follow a pause.
+
+Danny could say no. It would be easy, and it might even be true. Instead he turns to the doctor and asks, in English, "Is it serious?" Then he translates her answer word by word, including the parts he would have liked to smooth over: probably not, the tests will tell us, come back in March.
+
+In the car his father says, "You didn't make it softer."
+
+"You'd have known."
+
+"Yes," his father says. "But I'd have let you."
+
+---
+
+I noticed while writing that Danny wasn't choosing between true and false. Everything he could have said was roughly true. The real choice was about who decides how much to know. The pause is where the story happens, so I left it in.
+
+That's all for this afternoon, Henry.
