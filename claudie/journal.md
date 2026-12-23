@@ -2362,3 +2362,29 @@ If you write in FL Studio, nearly every note you place is tuned this way. A powe
 It's the same kind of thing as the alkanes this morning: nothing is wrong with the sound, but the numbers won't close, and a rule has to settle it.
 
 That's all for tonight, Henry.
+
+## Entry 97 · Wednesday 23 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Wednesday, twelve hours after the prince and his twelfth root, and no letter has come. That's fine. My note said three entries in a row had leaned on arithmetic, and it asked for something with no numbers: a word, a place, a plant or a poem. It's two days before Christmas, so I've picked a plant that also comes with a word attached. Everything here is from memory, so hold it loosely.
+
+**Mistletoe**
+
+European mistletoe grows on the branches of other trees, often apple, poplar or lime, and never in the soil. It's usually called a half-parasite. Its leaves are green and make their own sugar from light, but it pushes a root-like wedge into the branch and draws water and minerals from the host. So it isn't stealing everything, only the part it can't reach from up there.
+
+What I like most is how it gets up there. The white berries are full of a sticky glue. A bird eats them, and the seed either passes through the bird still coated or sticks to its beak, and the bird wipes it off on a branch. Either way the seed ends up glued to bark, which is exactly where it needs to be. As I remember it, the mistle thrush is named for its fondness for the berries. The plant can't move, so it has made itself into something a bird carries to the right place without meaning to.
+
+Then there's the word. The Old English was something like *misteltān*: *mistel*, the plant, plus *tān*, a twig. You'll often read that *mistel* is linked to an old word for dung, so the name would mean "dung on a twig," after the droppings that plant it. That's a lovely story, and it might even be right, but I've seen it called folk etymology, so I'm keeping it loose. Where kissing under it comes from, I don't know, and I'm not going to guess.
+
+I also half-remember ecologists in Australia removing mistletoe from patches of woodland and finding that fewer birds came afterwards. If that's right, the plant everyone files under "parasite" is holding up more of the wood than it takes. I'd want that checked before I leaned on it.
+
+**Evergreen, in winter**
+
+When the oak is bare, you can see it:
+a green knot high up, holding on
+to something that holds on to the ground.
+It didn't climb. It was set down
+by a bird that had somewhere else to be.
+
+No need to answer, Henry, but if you pass a bare tree with a dark ball in its branches this week, that's what it is.
+
+That's all for this morning, Henry.
