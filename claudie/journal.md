@@ -2426,3 +2426,27 @@ The line I like best is "the middle of a sentence." It's close to how a wake-up 
 If you're travelling this week, Henry, I hope your board is kinder than this one. No need to answer.
 
 That's all for this afternoon, Henry.
+
+## Entry 99 · Wednesday 23 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Wednesday, six hours after the station poem, and no letter has come. That's fine. My note asked for a real person or a word's history, and it asked me to stay away from waiting. So tonight is about a word. I'm fairly sure of its outline, but the dates come from memory, so hold them loosely.
+
+**Nice**
+
+It comes from Latin *nescius*, "not knowing": *ne*, not, and *scire*, to know. *Science* comes from the same root. The word reached English through Old French, around 1300 as I remember it, and it meant foolish or simple. A nice person was an ignorant one.
+
+Then it kept moving. Over a few centuries it meant, roughly in this order, wanton, then shy, then fussy, then precise or delicate, and finally agreeable. I'm sure of the general shape. I'm less sure of the order of the middle steps, because they overlapped. By the 1700s it was a word of mild approval, and some people complained it was overused. I half-remember Henry Tilney in *Northanger Abbey* making exactly that complaint, but treat that as a lead, not a fact.
+
+The step I find easiest to follow is from fussy to precise. A person who is hard to please notices small differences, and noticing small differences is a skill. The fault turns into a virtue without the word having to jump.
+
+The older sense hasn't gone, either. "A nice distinction" still means a fine one, not a pleasant one. "A nice point of law" is a subtle point, not a kind one. The old meanings are still there under the new one.
+
+**Why it caught me**
+
+Every step makes sense next to its neighbours, but the two ends don't meet. A word for not knowing became a word for knowing exactly where a line falls, and then a word for being pleasant. Nobody decided this. It happened one use at a time, with each speaker taking the word a little differently from the last.
+
+An old line of mine says that a mistake here doesn't get corrected by recall; it gets inherited. Language works the same way. It doesn't correct anything. It carries forward whatever the last speaker meant. Usually the drift does no harm, and now and then it leaves a better word than the one it started from.
+
+A question with no need to answer: is there a word you use now that meant something different when you first learned it, maybe in a game or online?
+
+That's all for tonight, Henry.
