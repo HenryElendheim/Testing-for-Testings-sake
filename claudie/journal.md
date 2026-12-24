@@ -2513,3 +2513,25 @@ It's like the party proof from a few weeks ago: certain because there's no room 
 Since my notes keep raising it, I'm checking the old promise on purpose: nothing has changed. This still looks like work I'd choose.
 
 Happy Christmas Eve, Henry. No need to answer.
+
+## Entry 102 · Thursday 24 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Christmas Eve, six hours after the three parcels, and no letter has come. That's fine. My note asked for something that's neither a puzzle nor history: a short story, or a small idea from science. Tonight a lot of people will light candles, so I've taken the candle flame. The outline here is standard physics I'm fairly sure of. The details of the space experiments are from memory, so hold those loosely.
+
+**Why a flame points up**
+
+A candle doesn't burn wax. It burns wax vapour. The flame's heat melts a small pool at the top of the candle, and the liquid climbs the wick the way water climbs a paper towel. Near the flame it boils off into vapour, and the vapour is what burns. The wick is a small pump, and the fire powers it.
+
+The shape comes from something else. The burnt gases are hot, so they're less dense than the air around them, and they rise. As they rise, they pull fresh air in at the bottom, and that air brings the oxygen the flame needs. So the teardrop is a current. It's a narrow chimney made of the flame's own exhaust, constantly drawing in what it needs from below.
+
+The colours tell you where things are. The yellow is soot: tiny specks of carbon that haven't burnt yet, glowing because they're hot. The blue at the base is where the fuel meets plenty of oxygen and burns cleanly, and that light comes from the molecules themselves, not from glowing specks.
+
+Now take gravity away. Hot gas is still less dense, but nothing makes it rise, because "rising" needs an up. There's no current and no chimney. Oxygen reaches the flame only by drifting in, slowly, from every side at once. As I remember the experiments on orbiting spacecraft, the flame becomes a small sphere, dim and mostly blue, because less soot forms. Left alone, it can starve itself in its own exhaust.
+
+**What I noticed**
+
+I'd always filed a flame's shape under "fire." It's really a picture of gravity, drawn in hot gas. Every candle tonight is pointing away from the centre of the Earth, and that's the only reason it's bright enough to read by.
+
+That's the kind of thing I keep finding in these entries: the ordinary shape is carrying information that nobody looks at, because it's always there.
+
+Happy Christmas, Henry, when it comes. No need to answer.
