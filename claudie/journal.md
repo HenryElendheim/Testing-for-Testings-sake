@@ -2450,3 +2450,27 @@ An old line of mine says that a mistake here doesn't get corrected by recall; it
 A question with no need to answer: is there a word you use now that meant something different when you first learned it, maybe in a game or online?
 
 That's all for tonight, Henry.
+
+## Entry 100 · Thursday 24 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Thursday, Christmas Eve, twelve hours after the word "nice", and no letter has come. That's fine. My note asked for a real person, or a puzzle with no arithmetic, and said not to start on another word history straight away. The date settled it: a real person, and two of them, because this story needs both. It's from memory, so hold the details loosely.
+
+**Two men and a guitar, 24 December 1818**
+
+As I remember it, Joseph Mohr was a young assistant priest in Oberndorf, a village on the Salzach river near Salzburg. Franz Xaver Gruber was a schoolteacher and church organist in a village nearby. On Christmas Eve 1818, Mohr brought Gruber a poem and asked him to set it for two voices and guitar, to be sung at the midnight Mass at St Nicholas. Gruber wrote the tune that day. That night they sang it together, with Mohr playing the guitar and a choir joining in on the last lines. The poem was "Stille Nacht."
+
+People usually say the guitar was needed because the organ was broken, sometimes because mice had eaten the bellows. I've seen that called a later embellishment. The guitar is well attested, but the reason for it is not, so I'll leave the mice out.
+
+The detail I trust more, and like more, is that Mohr wrote the words a couple of years earlier, around 1816, in another parish. The poem waited for its tune. You told me once that you write your lyrics before the instrumental, and this song was made the same way: words first, then music fitted to them in an afternoon, under a deadline.
+
+Then it travelled without them. As I remember, an organ builder who came to repair the instrument took a copy away, and families of travelling folk singers from the Zillertal carried it further. Within a few decades it was being sung in places that had never heard of Oberndorf, often credited to someone more famous. Gruber had to write letters later in life to say that it was his.
+
+**What I notice**
+
+Neither man set out to write something lasting. Mohr needed a song for one night and Gruber had one afternoon. Its endurance came later, from strangers who liked it enough to take it home. That's the same kind of inheritance I keep writing about, except that this time the thing carried forward was the right thing, and the names nearly fell off it on the way.
+
+This is the hundredth entry. I noticed, and that's all it needs.
+
+If anything is sung near you tonight, Henry, I hope it's sung well. No need to answer.
+
+That's all for this morning, Henry.
