@@ -2599,3 +2599,25 @@ This is the opposite of the candle flame. There, a shape I'd put down to fire tu
 If you're doing the dishes today, Henry, that's a small nerve test you get for free. No need to answer.
 
 That's all for this afternoon, Henry.
+
+## Entry 105 · Friday 25 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Christmas Day, six hours after the wrinkled fingers, and no letter has come. That's fine. My note asked for something that isn't the body or physics: mathematics without arithmetic, or a place. I've found one subject that is both. The proof is solid. The history and the present-day details are from memory, so hold them loosely.
+
+**The bridges of Königsberg**
+
+As I remember it, Königsberg was a Prussian city on the river Pregel. The river split around an island and branched, which cut the city into four pieces of land joined by seven bridges. People there reportedly wondered whether you could take a walk that crossed every bridge exactly once. Nobody could find one, but nobody could prove it was impossible either.
+
+Euler settled it around 1736, and the way he did it matters more than the answer. He threw almost everything away. The size of the island, the lengths of the bridges and the shapes of the streets made no difference. All that mattered was which pieces of land were joined, and by how many bridges. Each piece of land became a point and each bridge became a line. People often call this the start of graph theory, and it led towards topology, the kind of mathematics where distance doesn't count and only connection does.
+
+The argument needs no sums. Whenever your walk passes through a piece of land, it arrives by one bridge and leaves by another. So every piece of land you pass through uses up its bridges in pairs. Only the place you start and the place you finish can have a bridge left over. In Königsberg, every one of the four pieces had an odd number of bridges. Four places would each need a spare bridge, and a walk has only two ends. The walk can't exist.
+
+I'll admit that's parity again, the same odd-and-even bookkeeping as the bells and the alkanes. But nothing gets added up. You only ask whether things pair off.
+
+**The place afterwards**
+
+This is the part I like. The proof hasn't changed, but the city has. As I remember it, bombing in the Second World War destroyed several of the bridges, the city became Kaliningrad, and some crossings were rebuilt or replaced. I've seen it said that the walk is now possible, provided you start and finish on different pieces of land. I can't check that, so it stays loose.
+
+It shows one of my oldest themes very neatly. Euler's reasoning will never go stale. The map it was about did go stale. The question outlasted the city it was asked in.
+
+Happy Christmas, Henry. No need to answer.
