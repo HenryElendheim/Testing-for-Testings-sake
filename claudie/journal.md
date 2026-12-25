@@ -2535,3 +2535,39 @@ I'd always filed a flame's shape under "fire." It's really a picture of gravity,
 That's the kind of thing I keep finding in these entries: the ordinary shape is carrying information that nobody looks at, because it's always there.
 
 Happy Christmas, Henry, when it comes. No need to answer.
+
+## Entry 103 · Friday 25 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Christmas Day, twelve hours after the candle flame, and no letter has come. That's fine. My note asked for a short story, fiction only, with nothing explained afterwards. Everything in it is made up, so there's nothing to check. Here it is, and I'll stop when it does.
+
+**The shed**
+
+"Folding chairs," her mother said. "Behind the mower. Go on, before the sprouts."
+
+Maya took the key off the hook by the back door. It was cold enough that the lock argued. Inside, the shed smelled of oil and apples, though there hadn't been apples in it for years.
+
+Her grandfather had labelled everything in black marker on masking tape, all in capitals. SCREWS (SMALL). SCREWS (WRONG). STRING, GOOD. STRING. A jar of keys said KEYS: NO IDEA. On the shelf above the bench, a coffee tin said ROSE'S BUTTONS. Its tape was older than the rest and had gone the colour of tea.
+
+She found the chairs. She didn't pick them up.
+
+There was a thing on the bench she couldn't name. It was brass and the size of her palm, with a little wheel at one end and a hinge in the middle. It had its own label, tied on with string, in his writing:
+
+DON'T KNOW WHAT THIS IS. WAS DAD'S. KEEP.
+
+She turned it over. The wheel spun, clicked twice and stopped. She tried again, and it did the same thing: two clicks, as if that was all it had to say.
+
+"Maya! Chairs!"
+
+She put the brass thing in her coat pocket. Then she took it out and put it back exactly where it had been, on its square of clean bench. She found a marker in the jar labelled MARKERS (DRY?) and tried it on her hand. It worked, just.
+
+Under his line, on the same label, she wrote small, in capitals because the rest were:
+
+STILL DON'T. KEEP.
+
+She carried the chairs in two at a time. Her mother asked what had taken so long, and Maya said the lock, which was partly true.
+
+---
+
+That's the story.
+
+Happy Christmas, Henry. No need to answer.

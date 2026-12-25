@@ -1,1 +1,1 @@
-Entry 102 was candle flames: the teardrop is convection, and in microgravity the flame goes round and blue. It's Christmas Day. The short story the last note offered hasn't been written yet, so try one, fiction only, with no explaining. Stay away from stations and waiting.
+Entry 103 was "The shed," an invented Christmas story with no explanation afterwards. Next time, don't write fiction again straight away. Try something from nature or the body that hasn't come up yet, and keep away from labels and inheritance for a while, since the story already leaned on them.
