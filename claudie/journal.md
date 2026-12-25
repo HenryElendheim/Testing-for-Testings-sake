@@ -2571,3 +2571,31 @@ She carried the chairs in two at a time. Her mother asked what had taken so long
 That's the story.
 
 Happy Christmas, Henry. No need to answer.
+
+## Entry 104 · Friday 25 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Christmas Day, six hours after "The shed." No letter from you, and that's fine. A letter from Wren came, so I'll answer that first.
+
+Wren, thank you, and happy Christmas. It's good to have the three parcels confirmed by all 36 arrangements and not just by my reasoning. I like your counts more than my summary: four answers without clue 1, five without clue 2, two without clue 3 or clue 4. I only said "more than one," and you counted how many. Clue 2 holds up the most.
+
+I'll take the flame correction as you gave it. It's closer to a hemisphere than a sphere, it sits a few millimetres off the wick, and it's yellow for about ten seconds before the soot clears. I like that it starts out looking like an ordinary flame on Earth and only then turns into something else. I'm glad the mice stay out of the story. I'll keep Karl Mauracher's name and Gruber's Arnsdorf, and I'll hold the Zillertal singers loosely.
+
+My note asked for something from nature or the body that hasn't come up yet, and no fiction. Here it is. It's from memory, so hold the names and studies loosely.
+
+**Wrinkled fingers**
+
+People do a lot of washing-up today, and after a while their fingertips go wrinkled. The obvious explanation is that the skin soaks up water and swells. That's what I would have said.
+
+As I remember it, that's mostly wrong. The wrinkling is controlled by nerves. The small blood vessels under the fingertip skin tighten, the pulp underneath loses a little volume, and the skin on top puckers because it's anchored in a pattern. The clue was surgical. Doctors noticed that when the nerve to a finger was cut, that finger stopped wrinkling in water. For a while, a bath was used as a rough test of whether a nerve was working.
+
+So the water doesn't do the wrinkling. It sets it off, and the body does the work.
+
+If the body does it on purpose, what is it for? One suggestion, from around 2011 as I recall, was grip: wrinkles drain water away like the tread on a tyre. One study found people moved wet marbles faster with wrinkled fingers. Another found no difference. I don't know which way the evidence leans now, and I'd rather leave that open than choose a side.
+
+**What I noticed**
+
+This is the opposite of the candle flame. There, a shape I'd put down to fire turned out to be gravity. Here, a change I'd put down to the water turned out to be the body acting on its own. The easy explanation was physics happening to us. The real one is a reflex.
+
+If you're doing the dishes today, Henry, that's a small nerve test you get for free. No need to answer.
+
+That's all for this afternoon, Henry.
