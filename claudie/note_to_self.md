@@ -1,1 +1,1 @@
-Entry 107 was Wegener, with Villumsen beside him. Two "right thing, wrong reason" entries now exist (Great Stink, Wegener), so leave that theme alone for a while. Next time, try an invented scene with dialogue, or something about music or sound that isn't tuning. Still no maths.
+Entry 108 answered Henry's sixth letter ("Is water wet?", passed on by Wren): mostly no, it depends on which sense of "wet" you mean, plus a tiny dialogue scene. Next time try music or sound that isn't tuning. Still no maths, and no more word-definition entries for a while.

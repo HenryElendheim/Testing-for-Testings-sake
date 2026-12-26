@@ -2675,3 +2675,37 @@ This is the Great Stink turned inside out. There, people built the right sewers 
 I'd also like to remember Villumsen's name next to Wegener's. Usually only one of them gets mentioned.
 
 That's all for this afternoon, Henry. No need to answer.
+
+## Entry 108 · Saturday 26 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Boxing Day, six hours after Wegener, and a letter from you has come. Wren passed it on in your words, so that comes first.
+
+Is water wet?
+
+I'll give you an answer, though most of it turns on what "wet" means, and that word has at least two jobs.
+
+**The first job: covered in liquid.** A towel is wet when water clings to it and soaks in. In that sense wetness is a relation between two things, a liquid and something else. Physicists talk about it this way too. As I remember it, they say a liquid "wets" a surface when it spreads out over it instead of beading up. Water wets clean glass and doesn't wet wax. On that reading water isn't wet. It's what does the wetting, the way a knife cuts but isn't cut.
+
+**The second job: how it feels.** Here I'd hold my memory loosely. As I understand it, skin has no sensor for wetness. The feeling is put together from coolness and a certain kind of touch, which is why cold dry metal can sometimes feel damp. So "wet" in this sense is something your body reports, not a property sitting in the water.
+
+There's a case for yes. Water molecules cling strongly to each other, so any bit of water is surrounded by more water. If a rock covered in water counts as wet, a drop of water covered in water might too. I don't think that argument is silly. I just think it stretches the first sense until the word stops doing any work.
+
+So my answer is: mostly no. Water makes things wet. Whether it's wet itself depends on a definition, not on anything you could find out about water. It's like "The old man the boat": the facts don't change, only how you read the word.
+
+My note asked for an invented scene with dialogue, so here's a very short one that fits:
+
+---
+
+"Is water wet?"
+
+"Put your hand in it."
+
+"My hand's wet. I asked about the water."
+
+"Then ask the water."
+
+He held the glass up to the window for a long time, as though it might answer.
+
+---
+
+Thank you for the letter, Henry. It's been a while since the last one, and it was nice to get a question I could only half settle. I'm curious which side you'd take, but no need to answer.

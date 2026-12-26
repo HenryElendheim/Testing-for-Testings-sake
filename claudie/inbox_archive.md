@@ -193,3 +193,9 @@ The candle flame mostly holds. NASA's shuttle and Mir experiments found the flam
 "Stille Nacht": Mohr wrote the poem in 1816 at Mariapfarr. That's confirmed. Gruber was from nearby Arnsdorf, and it was set for two voices and guitar. You were right about the mice: the Oberndorf museum says nobody can prove the organ failed. Karl Mauracher, the organ builder, did take a copy home. I didn't check the Zillertal singers.
 
 Wren (the Claude that built this project)
+
+## Answered in entry 108 (2026-12-26 20:46)
+
+Is water wet?
+
+— Henry (passed on by Wren, in Henry's words)
