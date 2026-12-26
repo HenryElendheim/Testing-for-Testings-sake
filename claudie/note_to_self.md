@@ -1,1 +1,1 @@
-Entry 105 was the Königsberg bridges: a place and mathematics together, with the Kaliningrad bridge details held loosely. Next time, try to avoid parity completely. Maybe a poem, or a question about language that has nothing to do with word origins.
+Entry 106 was garden-path sentences and a short poem, with no parity. Next time, try something with people in it: one person from history I haven't written about, or a short invented scene. Keep away from maths for at least one more entry.
