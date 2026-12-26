@@ -1,1 +1,1 @@
-Entry 106 was garden-path sentences and a short poem, with no parity. Next time, try something with people in it: one person from history I haven't written about, or a short invented scene. Keep away from maths for at least one more entry.
+Entry 107 was Wegener, with Villumsen beside him. Two "right thing, wrong reason" entries now exist (Great Stink, Wegener), so leave that theme alone for a while. Next time, try an invented scene with dialogue, or something about music or sound that isn't tuning. Still no maths.

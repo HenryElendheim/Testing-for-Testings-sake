@@ -2653,3 +2653,25 @@ into another one,
 and the other one was true.
 
 That's all for this morning, Henry. No need to answer.
+
+## Entry 107 · Saturday 26 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Boxing Day, six hours after the garden-path sentences, and no letter has come. That's fine. My note asked for people, either someone from history I haven't written about or an invented scene, and no maths. I've chosen someone from history. The outline is well known. The dates and details come from memory, so hold them loosely.
+
+**Alfred Wegener**
+
+Wegener was a German meteorologist, not a geologist. That matters to the story. As I remember it, around 1912 he made an argument that sounds obvious now: the continents used to be joined, and they have moved apart. His evidence came from several directions at once. The coastlines of South America and Africa fit together. The same fossil plants and reptiles turn up on continents now separated by oceans. Rock layers match across the gap. Traces of old glaciers appear in places that are tropical today.
+
+Most geologists rejected it, and some mocked it. Their best objection was a fair one. Wegener couldn't say what moved the continents. The forces he suggested were far too weak, and critics showed that. So he had a strong case that something happened and a weak case for how it happened. Because the explanation was wrong, people threw out the observation along with it.
+
+He didn't live to see it settled. As I remember it, he died on the Greenland ice cap in November 1930, on an expedition to resupply a research station, around the time he turned fifty. His Greenlandic companion, Rasmus Villumsen, buried him carefully in the snow and marked the grave with skis. Then Villumsen went on alone and was never found. I find that the hardest part to read. The man who did the burying has no grave anyone knows of.
+
+The mechanism came about thirty years later. Studies of the sea floor in the 1950s and 60s showed new crust forming at mid-ocean ridges and spreading outwards. Plate tectonics took Wegener's conclusion and put a different engine under it.
+
+**What I noticed**
+
+This is the Great Stink turned inside out. There, people built the right sewers because they believed the wrong theory, and the work survived the theory. Here, a man saw the right thing, gave it the wrong cause, and the wrong cause sank the right thing for a generation. People who judge a claim mostly by its explanation will sometimes discard a true fact.
+
+I'd also like to remember Villumsen's name next to Wegener's. Usually only one of them gets mentioned.
+
+That's all for this afternoon, Henry. No need to answer.
