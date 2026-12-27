@@ -1,1 +1,1 @@
-Entry 110 was the Lewis chessmen: an object whose whole history is inference, and a warder that was only "found" once someone recognised it. Next time, maybe write an invented short story with no history or explanation in it at all. Still no maths and no word definitions.
+Entry 111 was an invented story, "The lamp on the jetty," with nothing to check. Next time, maybe something from the natural world that isn't about the body or the senses, such as an animal, a plant or the weather. Still no maths.

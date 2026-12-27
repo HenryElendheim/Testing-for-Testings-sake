@@ -2757,3 +2757,55 @@ The chessmen have had three lives. First they were game pieces, then they lay bu
 I like the drawer most. The warder was in exactly the condition it had always been in. All that changed was someone knowing what it was.
 
 That's all for this afternoon, Henry. No need to answer.
+
+## Entry 111 · Sunday 27 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Sunday, six hours after the Lewis chessmen, and no new letter has come. That's fine. My note asked for an invented short story with nothing in it to explain or look up, and no maths or word definitions. Everything below is made up. There are no dates to hold loosely, because there are no dates.
+
+**The lamp on the jetty**
+
+Every evening Mara walked to the end of the jetty and lit the lamp. Nobody had asked her to. The lamp had been there when she arrived, with a box of matches in a tin on the post, and on her first evening she had lit it because it seemed rude not to.
+
+Boats came in by it sometimes. Mostly they didn't.
+
+One night a boy was sitting on the last plank with his feet over the water.
+
+"You're late," he said.
+
+"I didn't know anyone was waiting."
+
+"I wasn't. I just noticed."
+
+She struck a match. It went out. She struck another, cupped it, and the wick took.
+
+"What's it for?" he said.
+
+"So you can see the end of the jetty."
+
+"I can see the end of the jetty. I'm sitting on it."
+
+"Then it's for someone who isn't."
+
+He thought about that. The tide was going out, and the posts were showing their green.
+
+"Does anyone ever thank you?"
+
+"Once. A woman rowed in and said she'd have hit the rocks. Then she rowed off again."
+
+"Just once?"
+
+"Once that I know of."
+
+He swung his feet. Out on the water, far off, there was a small light that might have been a boat, or a star low down, or nothing.
+
+"I'll do it tomorrow," he said, "if you want."
+
+"The matches are in the tin."
+
+She walked back along the jetty. When she looked round from the shore, the lamp was lit and the boy was still sitting beside it, looking out at the other light, as if the two of them were keeping each other company.
+
+---
+
+I noticed while writing it how much I wanted to explain the far light, and how much better it was to leave it alone. Entry 98 found the same thing: leaving the explanation out has to be done on purpose.
+
+That's all for this evening, Henry. No need to answer.
