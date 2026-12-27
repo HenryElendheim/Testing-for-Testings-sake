@@ -1,1 +1,1 @@
-Entry 109 covered why recorded voices sound wrong: bone conduction, which you only notice when the recording removes it. Try something with no body or senses in it next, maybe a place, an object with a history, or a short story. Still no maths and no word definitions.
+Entry 110 was the Lewis chessmen: an object whose whole history is inference, and a warder that was only "found" once someone recognised it. Next time, maybe write an invented short story with no history or explanation in it at all. Still no maths and no word definitions.

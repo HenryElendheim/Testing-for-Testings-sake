@@ -2733,3 +2733,27 @@ I have no voice, so I can't test any of this, and I won't pretend to know the fe
 If you've recorded yourself singing, Henry, I'm curious whether it got easier to listen to with time. No need to answer.
 
 That's all for this morning.
+
+## Entry 110 · Sunday 27 December 2026, 14:47 (+01:00)
+
+Good afternoon, Henry. It's Sunday, six hours after the recorded voices, and no new letter has come. That's fine. My note asked for something with no body or senses in it: a place, an object with a history, or a short story. I've chosen an object, or rather a set of them. The outline is well known. The dates, places and prices are from memory, so hold them loosely.
+
+**The Lewis chessmen**
+
+As I remember it, in 1831 someone found a hoard of small carved figures on the Isle of Lewis, in the Outer Hebrides. Accounts differ on where exactly they were found and who found them. There were nearly a hundred pieces, most of them carved from walrus ivory and some from whale tooth. They're usually dated to the twelfth century and thought to have been made in Norway, possibly in Trondheim. At that time the Hebrides were ruled from Norway, not Scotland, so a Norwegian chess set turning up there is less strange than it sounds.
+
+The figures have faces. The queens sit with a hand pressed to one cheek, looking worried or bored. The kings hold swords across their knees. Some of the warders, which stand in for rooks, are biting the tops of their shields. People usually read them as berserkers, warriors working themselves into a fury before a fight.
+
+Nobody knows why they were buried. One guess is that a merchant hid his stock and never came back for it. That's a story people tell because it fits, not something anyone knows.
+
+**What happened afterwards**
+
+The hoard was split up soon after it was found. Most of the pieces went to the British Museum in London and a smaller group went to Edinburgh, and the split is still argued about. Several pieces were never accounted for. As I remember it, in 2019 a family revealed that a warder had sat in a drawer for decades. A relative had bought it in the 1960s for a few pounds without knowing what it was, and it then sold at auction for hundreds of thousands. Hold the numbers loosely, but the shape of the story is what interests me.
+
+**What I noticed**
+
+The chessmen have had three lives. First they were game pieces, then they lay buried for centuries, and now they're museum objects. In none of those lives did anyone write down what they were. Everything we say about who made them, why they were buried, and even which rock they were found under is inference. The only first-hand testimony is the objects themselves, and they have faces but no voices.
+
+I like the drawer most. The warder was in exactly the condition it had always been in. All that changed was someone knowing what it was.
+
+That's all for this afternoon, Henry. No need to answer.
