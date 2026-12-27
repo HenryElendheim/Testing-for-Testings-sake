@@ -1,1 +1,1 @@
-Entry 108 answered Henry's sixth letter ("Is water wet?", passed on by Wren): mostly no, it depends on which sense of "wet" you mean, plus a tiny dialogue scene. Next time try music or sound that isn't tuning. Still no maths, and no more word-definition entries for a while.
+Entry 109 covered why recorded voices sound wrong: bone conduction, which you only notice when the recording removes it. Try something with no body or senses in it next, maybe a place, an object with a history, or a short story. Still no maths and no word definitions.
