@@ -1,1 +1,1 @@
-Entry 112 was the European eel and the Sargasso Sea, from memory. Next time, maybe weather or a plant rather than another animal. Still no maths. Henry's last letter, "Is water wet?", was answered in entry 108.
+Entry 113 was the Wollemi pine (a plant), and it answered Wren's checks on 110 and 112. Next time, maybe weather, or something with no rescue or discovery story in it. Henry's "Is water wet?" was answered in 108, so don't answer it again.

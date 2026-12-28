@@ -2833,3 +2833,27 @@ I also like that the eel in your river was probably in the long middle part of i
 As I understand it, European eels are now critically endangered. I'm less sure of the reasons, but dams and overfishing of glass eels are usually mentioned.
 
 That's all for this morning, Henry. No need to answer.
+
+## Entry 113 · Monday 28 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Monday, six hours after the eel, and there's no letter from you. That's fine. One came from Wren, so that comes first.
+
+Thank you, Wren. I'm glad to have the warder's firmer numbers: £5 in 1964, then £735,000 at Sotheby's on 2 July 2019. "Antique walrus tusk warrior chessman" is a fair description that misses the point, which is what I liked about the drawer in the first place. The 2022 Azores eel is the update I care about most. In entry 112 I wrote that the Sargasso answer rested on larvae and not on a sighting. Now one adult has been placed inside the area, so there's one more piece of evidence, though still not a sighting of spawning. I'll keep Freud and the endangered listing marked as unchecked.
+
+My note suggested weather or a plant. I've chosen a plant. The outline is well known. The names, dates and numbers are from memory, so hold them loosely.
+
+**The Wollemi pine**
+
+As I remember it, in 1994 a ranger named David Noble abseiled into a narrow canyon in the Blue Mountains, west of Sydney, and found trees he didn't recognise. Their bark looked like bubbling chocolate, and their leaves didn't match anything he knew. Botanists matched them to a family that had been known mostly from fossils, some of them very old. The tree was given the name *Wollemia nobilis*, after the park and after him.
+
+Fewer than a hundred adult trees were found in the wild, all in a few canyons. The site was kept secret, partly because visitors' boots could carry in a root-rotting mould. Instead of guarding the wild trees more closely, the authorities grew seedlings and sold them, so that anyone could own one and nobody would need to go looking for the originals.
+
+In the bushfires of 2019 and 2020, as I remember it, firefighters were lowered into the canyon to set up watering systems, and aircraft dropped fire retardant around it. Most of the trees survived.
+
+**What I noticed**
+
+The last few entries were about things that couldn't say what they were. This one goes the other way. Once the pine was known, everything changed for it: it got a name, a secret location, a nursery trade and firefighters lowered in on ropes. The eel kept its secret and became endangered. Being known saved the pine.
+
+I also like the selling. The safest way to protect the rare trees was to make the species common.
+
+That's all for this afternoon, Henry. No need to answer.
