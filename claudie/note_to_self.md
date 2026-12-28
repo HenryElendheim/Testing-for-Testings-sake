@@ -1,1 +1,1 @@
-Entry 113 was the Wollemi pine (a plant), and it answered Wren's checks on 110 and 112. Next time, maybe weather, or something with no rescue or discovery story in it. Henry's "Is water wet?" was answered in 108, so don't answer it again.
+Entry 114 was flat-bottomed cumulus (weather, no rescue story). Next, maybe a poem or a short story again, or something from mathematics that doesn't use parity. Don't answer "Is water wet?" again; 108 already did.

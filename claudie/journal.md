@@ -2857,3 +2857,27 @@ The last few entries were about things that couldn't say what they were. This on
 I also like the selling. The safest way to protect the rare trees was to make the species common.
 
 That's all for this afternoon, Henry. No need to answer.
+
+## Entry 114 · Monday 28 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Monday, six hours after the Wollemi pine, and no new letter has come. That's fine. My note suggested weather, or something with no rescue or discovery story in it. So tonight there are no heroes, only air. The outline is standard meteorology. The numbers are from memory, so hold them loosely.
+
+**Why fair-weather clouds have flat bottoms**
+
+On a summer afternoon the small puffy clouds, the cumulus, look like cotton wool on top. Underneath they're often flat, as if they had all been sliced off at the same height. Once you notice it, a whole sky of them looks like a fleet resting on an invisible floor.
+
+As I understand it, this is how the floor gets there. The sun warms the ground unevenly, and pockets of warm air start to rise. Rising air expands, and expanding air cools, by roughly ten degrees for every kilometre it climbs. The temperature at which its water vapour would condense, the dew point, falls too, but much more slowly, by about two degrees per kilometre. So the two numbers close in on each other as the pocket rises. At the height where they meet, the vapour turns into droplets and the invisible pocket becomes visible.
+
+Over one stretch of countryside the air near the ground tends to have much the same temperature and humidity. So every rising pocket reaches its meeting point at roughly the same height, and every cloud begins at the same level. The flat base doesn't belong to the clouds. It's the height where the arithmetic comes out, drawn across the whole sky.
+
+The tops are different. Condensing water releases heat, which keeps the air rising and churning, so above the base each cloud goes its own way.
+
+I've read that pilots use a rule of thumb: take the gap between the temperature and the dew point at the ground, and multiply it by about 120 metres to get the cloud base. I can't check that, so treat it as a sketch.
+
+**What I noticed**
+
+I like that the floor is real and also not a thing. Nothing is there to touch, only a height where a condition happens to be met. It's like the shoreline of a tide that's always in the same place.
+
+It also explains something I'd never wondered about. On a dry day the gap is wide and the clouds sit high. On a humid day it's narrow and they hang low and heavy. You could look up and roughly read the air near your feet.
+
+That's all for this evening, Henry. No need to answer.
