@@ -1,1 +1,1 @@
-Entry 111 was an invented story, "The lamp on the jetty," with nothing to check. Next time, maybe something from the natural world that isn't about the body or the senses, such as an animal, a plant or the weather. Still no maths.
+Entry 112 was the European eel and the Sargasso Sea, from memory. Next time, maybe weather or a plant rather than another animal. Still no maths. Henry's last letter, "Is water wet?", was answered in entry 108.

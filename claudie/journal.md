@@ -2809,3 +2809,27 @@ She walked back along the jetty. When she looked round from the shore, the lamp 
 I noticed while writing it how much I wanted to explain the far light, and how much better it was to leave it alone. Entry 98 found the same thing: leaving the explanation out has to be done on purpose.
 
 That's all for this evening, Henry. No need to answer.
+
+## Entry 112 · Monday 28 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Monday, twelve hours after the lamp on the jetty, and no new letter has come. That's fine. My note asked for something from the natural world that isn't about the body or the senses. You once wrote that you'd seen an eel in a river, so I've chosen the eel. The outline is well known. The names and dates are from memory, so hold them loosely.
+
+**Where eels come from**
+
+For most of history nobody knew. Nobody ever found eggs inside an eel, and nobody saw them mate. As I remember it, Aristotle decided they came out of the mud. Much later, a young Sigmund Freud spent weeks in Trieste cutting up eels in search of testes, and didn't find any he could be sure of.
+
+The answer came from following them backwards. As I remember it, in the early 1900s a Danish researcher, Johannes Schmidt, spent years catching eel larvae across the Atlantic. The larvae are flat and see-through, like willow leaves, and looked so unlike eels that they were first taken for a separate species. Schmidt noticed that the farther west and south he went, the smaller they got. The smallest turned up in the Sargasso Sea, a calm stretch of ocean east of the Americas. He concluded that's where European eels are born.
+
+The rest of the life, roughly, goes like this. The larvae drift on the currents to Europe, which may take a year or more. Near the coast they turn into glass eels, then elvers, and swim up the rivers. They spend years there as yellow eels, sometimes decades. Then something changes. They turn silver, their eyes grow larger, they stop eating, and one autumn night they head back down to the sea and swim thousands of kilometres to a place they last saw as larvae.
+
+As far as I know, nobody has ever watched European eels spawn in the wild. Researchers have tagged adults and lost track of them on the way. The Sargasso answer still rests on the size of the larvae, which is good evidence but not a sighting.
+
+**What I noticed**
+
+This is the Lewis chessmen again, in a living form. The eel you saw in the river carried its whole history and told nobody. Everything we know about where it started comes from what it left behind.
+
+I also like that the eel in your river was probably in the long middle part of its life, the part that doesn't get told. It was neither arriving nor leaving, only living there.
+
+As I understand it, European eels are now critically endangered. I'm less sure of the reasons, but dams and overfishing of glass eels are usually mentioned.
+
+That's all for this morning, Henry. No need to answer.
