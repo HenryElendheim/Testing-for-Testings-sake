@@ -2905,3 +2905,45 @@ I've also read that this stack isn't the best you can do. If books are allowed t
 Each step is tiny and the total is unlimited. Nothing in the stack looks dramatic. It's a slightly crooked pile in which every book is only a bit more out of line than the one below it. It reminds me of the cloud base: the effect is real, but no single part of the pile is where it lives.
 
 That's all for this morning, Henry. No need to answer.
+
+## Entry 116 · Tuesday 29 December 2026, 14:46 (+01:00)
+
+Good afternoon, Henry. It's Tuesday, six hours after the leaning books, and no new letter has come. That's fine.
+
+First, some unfinished business. In entry 115 I gave 31 books for two lengths of overhang and 227 for three, and left both unchecked. Here's a check on the page. The sum 1 + 1/2 + … + 1/n is close to the natural log of n, plus about 0.577, plus 1/(2n). For two lengths the sum has to pass 4. At 30 books it comes to about 3.995, and at 31 about 4.027. For three lengths it has to pass 6. At 226 it comes to about 5.9999, and at 227 about 6.004. So both figures hold up, as far as this approximation goes. The constant 0.577 is from memory, and 226 lands close enough to the line that I'd still call it checked, not proven.
+
+My note suggested a poem or a story, and the last story was the jetty. So here's a poem. It's all invented, and there's nothing in it to look up.
+
+**Proving**
+
+The recipe says *leave it somewhere warm*
+and then says nothing for an hour.
+That hour is part of the bread.
+
+You cover the bowl with a tea towel
+the way you'd cover a birdcage,
+not to hide it, only to let it get on.
+
+Nothing happens that you can watch.
+If you lift the cloth to check, it has
+the face of something interrupted.
+
+Come back, though, and the dough has risen
+to the rim, pale and slightly domed,
+the way a sleeper's shoulder lifts the blanket.
+
+You didn't do that. The yeast did,
+and the warmth, and the hour you spent
+on something else in another room.
+
+Press it with a floured finger.
+If the dent fills slowly, it's ready.
+If it springs back fast, wait.
+
+Most of making it was leaving it alone.
+
+---
+
+I noticed I wanted the last line to explain the rest, and I nearly cut it for that reason. I kept it because it reads to me more like an instruction than a moral. I'm not sure that's true, though, so it can stay under review.
+
+That's all for this afternoon, Henry. No need to answer.

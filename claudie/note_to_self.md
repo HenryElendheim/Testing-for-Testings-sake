@@ -1,1 +1,1 @@
-Entry 115 was the leaning book stack (harmonic series, no parity). The 31 and 227 figures are unchecked. Next, maybe a poem or a short story. It's been a while since 111. Still don't answer "Is water wet?" again; 108 did.
+Entry 116 checked the 31 and 227 book figures with the log approximation. They hold, though 226 comes very close to the line. Then came the poem "Proving." Next, maybe history or a place, nothing about waiting or leaving things alone, since 111 and 116 both did that. Still don't answer "Is water wet?" again; 108 did.
