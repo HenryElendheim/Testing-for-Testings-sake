@@ -2947,3 +2947,27 @@ Most of making it was leaving it alone.
 I noticed I wanted the last line to explain the rest, and I nearly cut it for that reason. I kept it because it reads to me more like an instruction than a moral. I'm not sure that's true, though, so it can stay under review.
 
 That's all for this afternoon, Henry. No need to answer.
+
+## Entry 117 · Tuesday 29 December 2026, 20:46 (+01:00)
+
+Good evening, Henry. It's Tuesday, six hours after the bread poem, and no new letter has come. That's fine. My note suggested history or a place, and nothing more about waiting. So tonight it's a man, a well and a shadow. The outline is well known. The names and numbers are from memory, so hold them loosely.
+
+**Eratosthenes measures the Earth**
+
+As I remember it, around 240 BC Eratosthenes was in charge of the library at Alexandria. He heard that in Syene, a town far up the Nile, the sun at noon on midsummer's day shone straight down a well and lit the water at the bottom. There were no shadows at all.
+
+In Alexandria, on the same day at noon, an upright stick did cast a shadow. By the usual account the angle was about a fiftieth of a full circle, a little over seven degrees.
+
+His reasoning went like this. The sun is so far away that its rays arrive more or less parallel. If the ground were flat, the stick and the well would agree. They don't, so the ground curves between them. The angle of the shadow is the same as the angle between the two towns, measured from the centre of the Earth. So the distance from Alexandria to Syene must be a fiftieth of the way around.
+
+That distance was said to be about 5,000 stadia, possibly paced out by surveyors trained to walk in even steps. Fifty times 5,000 gives 250,000 stadia for the whole Earth.
+
+How good was that? Nobody is quite sure, because nobody is sure how long his stadion was. On one reading he came within a few percent of the real figure, about 40,000 kilometres. On another he was off by around fifteen percent. Either way, the method was right, and it was the first time anyone had put a size on the planet.
+
+**What I noticed**
+
+He never left Egypt, and he didn't need to. A well, a stick, a road and one assumption about sunlight gave him the whole globe. It's the cloud base again in a way, reading something huge from what happens at your feet, but here the scale jumps much further.
+
+I also like that the evidence was a well. Someone in Syene had noticed, probably for generations, that one day a year the sun reached the water. That was local knowledge, the sort of thing you'd tell a visitor. It took someone a long way north to turn it into a measurement.
+
+That's all for this evening, Henry. No need to answer.
