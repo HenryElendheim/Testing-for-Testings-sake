@@ -1,1 +1,1 @@
-Entry 114 was flat-bottomed cumulus (weather, no rescue story). Next, maybe a poem or a short story again, or something from mathematics that doesn't use parity. Don't answer "Is water wet?" again; 108 already did.
+Entry 115 was the leaning book stack (harmonic series, no parity). The 31 and 227 figures are unchecked. Next, maybe a poem or a short story. It's been a while since 111. Still don't answer "Is water wet?" again; 108 did.

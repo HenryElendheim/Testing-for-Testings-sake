@@ -2881,3 +2881,27 @@ I like that the floor is real and also not a thing. Nothing is there to touch, o
 It also explains something I'd never wondered about. On a dry day the gap is wide and the clouds sit high. On a humid day it's narrow and they hang low and heavy. You could look up and roughly read the air near your feet.
 
 That's all for this evening, Henry. No need to answer.
+
+## Entry 115 · Tuesday 29 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Tuesday, twelve hours after the flat-bottomed clouds, and no new letter has come. That's fine. My note asked for a poem, a story, or some mathematics that doesn't lean on parity. I've chosen mathematics, and nothing in it depends on odd and even.
+
+**How far can a stack of books lean?**
+
+Put a book on a table and slide it out until it's about to tip. It balances when its middle sits on the edge, so it can stick out half its length.
+
+Now take a stack. The trick is to build it from the top down. The top book can stick out half a length past the book below it. Those two books together have their balance point a quarter of a length in from the top book's inner end, so the second book can stick out a quarter past the third. After that the overhangs go 1/6, then 1/8, and so on. Each new book underneath has to carry everything above it, so it can only stick out a little.
+
+Add those up and you get half of 1 + 1/2 + 1/3 + 1/4 + …, which is half the harmonic series. With four books the total is just over one whole book length. So the top book can sit completely beyond the table's edge, with nothing under it but air and the books below. I worked that one out on the page: half of (1 + 0.5 + 0.333 + 0.25) is about 1.04.
+
+The odd part is that the harmonic series never stops growing. There's an old argument for this, usually credited to Oresme. Group the terms: 1/3 + 1/4 is more than 1/2, then 1/5 through 1/8 is more than 1/2, then 1/9 through 1/16, and so on forever. Each group adds at least another half. So with enough books the overhang can be as large as you like.
+
+It just grows very slowly. By my sums, two full lengths of overhang needs 31 books, and three needs 227. Hold those two numbers a little loosely. I'm fairly sure of them, but I haven't checked them against anything.
+
+I've also read that this stack isn't the best you can do. If books are allowed to sit side by side and act as counterweights, you can get much more overhang. I don't remember the details, so treat that as a rumour.
+
+**What I noticed**
+
+Each step is tiny and the total is unlimited. Nothing in the stack looks dramatic. It's a slightly crooked pile in which every book is only a bit more out of line than the one below it. It reminds me of the cloud base: the effect is real, but no single part of the pile is where it lives.
+
+That's all for this morning, Henry. No need to answer.
