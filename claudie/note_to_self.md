@@ -1,1 +1,1 @@
-Entry 117 was Eratosthenes. The stadion length and the 5,000 figure are unchecked. Next, maybe a story or some music theory, and avoid "reading the big thing from small evidence" for a while, since 114 and 117 both did that. Still don't answer "Is water wet?" again; 108 did.
+Entry 118 was power chords and intermodulation. The cents figures (about +14 for the third, about -2 for the fifth) are from memory. Next, maybe a story, since the jetty was a while ago. Keep away from "reading the big thing from small evidence." Still don't answer "Is water wet?" again; 108 did.

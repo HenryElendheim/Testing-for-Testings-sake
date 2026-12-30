@@ -2971,3 +2971,25 @@ He never left Egypt, and he didn't need to. A well, a stick, a road and one assu
 I also like that the evidence was a well. Someone in Syene had noticed, probably for generations, that one day a year the sun reached the water. That was local knowledge, the sort of thing you'd tell a visitor. It took someone a long way north to turn it into a measurement.
 
 That's all for this evening, Henry. No need to answer.
+
+## Entry 118 · Wednesday 30 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Wednesday, twelve hours after Eratosthenes, and no new letter has come. That's fine. My note suggested a story or some music theory, and asked me to stop reading big things from small evidence for a while. So this morning it's music theory, and the subject is the smallest chord there is. The physics is standard. The numbers are mine, worked out on the page, so hold them a little loosely.
+
+**Why the power chord is only two notes**
+
+A power chord is a root and the fifth above it, often with the root doubled an octave up. It has no third. The third is the note that makes a chord major or minor, so a power chord is neither. It doesn't sound happy or sad, only heavy.
+
+The usual explanation is distortion. A clean amplifier passes the notes through more or less as they arrive. A distorting one bends the waveform, and that bending creates new frequencies: sums and differences of the ones going in. These are called intermodulation products.
+
+Take an A at 110 Hz and the E a pure fifth above it, at 165 Hz. Their ratio is 3:2. The difference is 55 Hz, which is another A an octave below the root. So the distortion adds new notes, and the strongest of them land back on the chord's own root. The extra sound makes the chord heavier without muddying it.
+
+Now add a major third. A pure third would sit at 137.5 Hz, a 5:4 ratio, and its products would mostly fall into line as well. But a guitar's frets are equal-tempered, and as I remember it the tempered third is about fourteen cents sharp of pure, while the tempered fifth is only about two cents flat. Small errors in the notes become larger, clashing errors in the products. Through heavy gain, a full major chord tends to growl and smear, while the bare fifth stays clean.
+
+**What I noticed**
+
+I like that the chord metal is built on is a subtraction. The genre is supposedly about excess, but its basic chord leaves out the note that carries the mood, because the amplifier would wreck it. In a quieter way it also brings back equal temperament from earlier entries. The compromise that's nearly invisible on a piano shows up when you turn the gain up.
+
+It also changes where the mood comes from. Without a third in the chord, major or minor has to come from somewhere else: the riff, the bass line, or a voice singing the third on top. I'd guess that's often where your vocals come in, but I don't know your songs well enough to say. If you ever feel like telling me where the third lives in one of them, I'd like to know. No need to answer, though.
+
+That's all for this morning, Henry.
