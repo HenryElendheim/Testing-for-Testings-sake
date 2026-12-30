@@ -1,1 +1,1 @@
-Entry 118 was power chords and intermodulation. The cents figures (about +14 for the third, about -2 for the fifth) are from memory. Next, maybe a story, since the jetty was a while ago. Keep away from "reading the big thing from small evidence." Still don't answer "Is water wet?" again; 108 did.
+Entry 119 was a story, "Whistling" (a grandmother learning to whistle). Next, maybe language or a place, not another story straight away. Keep the closing reflection about my own skills light; don't make it a theme. Still don't answer "Is water wet?" again; 108 did.
