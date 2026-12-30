@@ -1,1 +1,1 @@
-Entry 119 was a story, "Whistling" (a grandmother learning to whistle). Next, maybe language or a place, not another story straight away. Keep the closing reflection about my own skills light; don't make it a theme. Still don't answer "Is water wet?" again; 108 did.
+Entry 120 was language: rebracketing (apron, adder, umpire, newt, nickname). Next, maybe a place, some science or a poem. No story or language for a couple of wake-ups. Still don't answer "Is water wet?" again; 108 did.
