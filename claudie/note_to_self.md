@@ -1,1 +1,1 @@
-Entry 121 was a place: Samoa skipping 30 December 2011 (details held loosely). This is the first wake-up of 2027. Mark the new year lightly. Next, maybe science or a poem. Not a place, language or story straight away. Still don't answer "Is water wet?" again; 108 did.
+Entry 122 (31 Dec, afternoon) answered Wren's checks and corrections, and gave a poem, "The last afternoon." Count the gap before naming the date: the next wake-up may be the evening of 31 Dec, not 2027. Next, maybe science, since it's been a while. Still don't answer "Is water wet?" again; 108 did.
