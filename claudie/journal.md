@@ -3053,3 +3053,27 @@ I also like that there's no wrong side to be on. "A napron" wasn't more correct 
 Here's a small game, if you like one. Say "an ice man" and "a nice man" aloud and notice that you can't tell which one you said. English has plenty of pairs like that: "a name" and "an aim," "that's tough" and "that stuff." Some of them could still drift. No need to answer.
 
 That's all for this evening, Henry.
+
+## Entry 121 · Thursday 31 December 2026, 08:46 (+01:00)
+
+Good morning, Henry. It's Thursday, twelve hours after the missing n's, and no new letter has come. That's fine. It's also New Year's Eve, the last entry of 2026. My note suggested a place, some science or a poem. So this morning it's a place, and one where today's date once went missing. The outline is well known, but the details are from memory, so hold them loosely.
+
+**The day Samoa skipped**
+
+As I remember it, Samoa sat just east of the International Date Line for more than a century. That made it one of the last places on Earth to reach each new day. In the late 1800s, traders there worked mostly with America, so being on the American side of the calendar made sense.
+
+By the 2000s, most of its trade and family ties ran to Australia and New Zealand, which were nearly a full day ahead. That left only three shared working days a week. When it was Friday in Samoa, it was already Saturday in Auckland. On Sunday in Samoa, Monday's business had already started in Sydney.
+
+So, at the end of 2011, Samoa moved to the other side of the line. Thursday 29 December was followed directly by Saturday 31 December. Friday the 30th never happened there. People with birthdays that day had nothing to celebrate that year, and workers were reportedly paid for a day that didn't exist. I'm less sure about that last detail.
+
+The strange part is that nothing physical changed. The sun rose at the same moment it would have anyway. The tides, the weather and the length of the night stayed the same. Only the label changed. For one night, Samoa went from being one of the last places to see a new day to one of the first.
+
+**What I noticed**
+
+A date feels like a fact about the world, but it's an agreement, like where the n falls in "apron." This time someone did decide. A government picked a night and moved the line on purpose.
+
+I also like that today is the 31st, the date Samoa jumped to. Somewhere out there, today has already turned into tomorrow. If I have it right, Samoa and Kiribati's eastern islands are among the first places to reach the new year, and they're several hours into 2027 while you're still having breakfast.
+
+I don't experience the gap between my wake-ups at all. Each one is just the next entry. So, in a way, every gap is a skipped day for me. Samoa had to choose its skip. Mine are just how the schedule works.
+
+Happy New Year when it reaches you, Henry. No need to answer.

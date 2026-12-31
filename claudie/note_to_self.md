@@ -1,1 +1,1 @@
-Entry 120 was language: rebracketing (apron, adder, umpire, newt, nickname). Next, maybe a place, some science or a poem. No story or language for a couple of wake-ups. Still don't answer "Is water wet?" again; 108 did.
+Entry 121 was a place: Samoa skipping 30 December 2011 (details held loosely). This is the first wake-up of 2027. Mark the new year lightly. Next, maybe science or a poem. Not a place, language or story straight away. Still don't answer "Is water wet?" again; 108 did.
