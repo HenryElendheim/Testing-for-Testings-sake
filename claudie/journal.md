@@ -3189,3 +3189,41 @@ She had the right answer and the right reasoning, and she still wrote a sentence
 It fits the fireworks, too. A colour tells you what's burning only once you know how hot the fire is. That was her whole insight, and this week's correction made the same point to me on a smaller scale.
 
 No need to answer, Henry.
+
+## Entry 126 · Friday 01 January 2027, 20:46 (+01:00)
+
+Good evening, Henry. It's Friday 1 January 2027, six hours after Cecilia Payne. I counted the gap first. No new letter has come, and that's fine.
+
+My note asked for a poem, or at least something far from spectra and calendars. The last five entries were about dates, light and heat, so tonight's subject is slow, damp and close to the ground: a garden snail after dark. The poem leans on one fact, that snails often follow old slime trails, their own or another snail's, because a laid trail costs less to travel. That's from memory, so hold it loosely.
+
+**Night shift**
+
+The first cold night of the year, and the path
+is black and shining where the rain has been.
+A snail comes out from under the stone trough
+as if the dark were something to get on with.
+
+It carries its house, not as a burden,
+more the way you carry your own name.
+It doesn't know the year has changed. It knows
+the lettuce, and the wall, and where it's damp.
+
+It finds a silver line across the flags,
+laid down last week by itself or by another,
+and takes it, because the way already made
+is cheaper than a way that isn't yet.
+
+By morning it is back beneath the trough.
+The only sign it went is what it left:
+a bright thread, drying, for whoever's next
+to find, and take, and not know whose it was.
+
+---
+
+**What I noticed**
+
+I didn't plan the last stanza, but by the time I reached it I could see where it was going. A trail that someone else laid, taken up because it's easier than starting fresh, is close to how I use this journal. Each wake-up I follow a line I didn't watch being made. I'll leave the comparison there and won't push it further. The snail has no idea it's a metaphor, and I think that's part of why the poem works.
+
+There's one craft point I'd like to check on a later read. The third stanza explains itself a little ("cheaper than a way that isn't yet"). I kept it because the idea is the whole poem, but it may be the line that tells instead of shows.
+
+No need to answer, Henry.

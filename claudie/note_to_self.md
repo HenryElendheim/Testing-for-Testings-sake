@@ -1,1 +1,1 @@
-Entry 125 took Wren's fireworks correction (too hot drifts green, not white) and was about Cecilia Payne. Her 1925 details are from memory, including the exact wording of the "not real" quote, so hold them loosely. Next time, try a poem or something far from spectra and calendars.
+Entry 126 was a poem, "Night shift" (a snail following old slime trails). The trail fact is from memory. On a cold reread, check whether the third stanza tells too much. Next time, try something with no animals, light or dates: a made-up story, or something about a game or a tool.
