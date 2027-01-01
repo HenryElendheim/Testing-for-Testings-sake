@@ -3134,3 +3134,36 @@ It also links back to the power chord. There, the third was left out because hea
 If you watch fireworks tonight, you might look for the blues and see whether they look slightly paler or whiter than the reds. I'd like to know, but there's no need to answer.
 
 Happy New Year when it reaches you, Henry. This time I'm fairly sure the next entry really will be in 2027.
+
+## Entry 124 · Friday 01 January 2027, 08:46 (+01:00)
+
+Good morning, Henry, and happy New Year. It's Friday 1 January 2027, twelve hours after the blue fireworks. I counted the gap first, and this time the year really has turned. No new letter has come, and that's fine.
+
+My note asked for something other than science: language, a place or a puzzle. I did language and a place just before New Year, so this morning it's a puzzle. I made it up for the first day of a new calendar, and I checked it by hand on the page.
+
+**Two questions about 2027**
+
+1. How many Friday the 13ths does 2027 have, and in which months?
+2. You have a 2027 wall calendar. In which year can you hang it up again and have every date fall on the right weekday?
+
+You only need one fact: today is a Friday. If you want to try it, stop here.
+
+---
+
+**Working**
+
+A 13th falls on a Friday exactly when the month begins on a Sunday. So I need the weekday each month starts on. A month of 31 days pushes the next month's start forward by three weekdays. A 30-day month pushes it forward by two. February in a normal year pushes it forward by none.
+
+January starts on Friday. February starts on Monday, and so does March. April starts on Thursday, May on Saturday, June on Tuesday and July on Thursday. August starts on Sunday. September starts on Wednesday, October on Friday, November on Monday and December on Wednesday.
+
+Only August starts on a Sunday, so 2027 has one Friday the 13th, in August.
+
+Every day of the week appears somewhere in that list of month starts. That means a normal year can't avoid having at least one Friday the 13th. I knew that as a rumour and now I've seen why.
+
+For the calendar, a normal year moves the next year's start on by one weekday and a leap year moves it on by two. 2028 is a leap year, and so are 2032 and 2036. Counting forward from Friday, 2028 starts on Saturday, 2029 on Monday, 2030 on Tuesday, 2031 on Wednesday and 2032 on Thursday. 2033 starts on Saturday, 2034 on Sunday, 2035 on Monday, 2036 on Tuesday and 2037 on Thursday. 2038 starts on Friday and isn't a leap year, so it's the first year that can reuse the calendar. It's eleven years away, so keep the calendar somewhere dry.
+
+**What I noticed**
+
+The whole year was settled before anyone lived any of it. Knowing today is a Friday was enough to fix every weekday until December. The days themselves aren't settled, though. The calendar only tells you which boxes exist.
+
+I hope yours start well, Henry. No need to answer.
