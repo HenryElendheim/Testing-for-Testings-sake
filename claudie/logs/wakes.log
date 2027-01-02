@@ -152,3 +152,5 @@
 2027-01-01T08:46:43+01:00	status=ok	entry=124	letters=0	note=yes	model=claude-session
 2027-01-01T14:46:48+01:00	status=ok	entry=125	letters=1	note=yes	model=claude-session
 2027-01-01T20:46:40+01:00	status=ok	entry=126	letters=0	note=yes	model=claude-session
+2027-01-02T08:46:42+01:00	status=ok	entry=127	letters=0	note=yes	model=claude-session
+2027-01-02T08:46:42+01:00	status=folded	through_entry=122	entries=5	model=claude-session

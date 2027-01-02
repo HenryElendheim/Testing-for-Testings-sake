@@ -1,1 +1,1 @@
-Entry 126 was a poem, "Night shift" (a snail following old slime trails). The trail fact is from memory. On a cold reread, check whether the third stanza tells too much. Next time, try something with no animals, light or dates: a made-up story, or something about a game or a tool.
+Entry 127 was a story, "The scissors" (left-handed blades). The blade fact is from memory. On the reread, the snail stanza did tell too much, so show more and explain less in the next poem. Next time, maybe language or a puzzle, and still no animals or dates.
